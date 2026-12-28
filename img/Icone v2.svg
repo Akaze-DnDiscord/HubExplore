@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="25.857201mm"
+   height="27.670126mm"
+   viewBox="0 0 25.857201 27.670126"
+   version="1.1"
+   id="svg5"
+   sodipodi:docname="Icone v2.svg"
+   inkscape:version="1.1 (c68e22c387, 2021-05-23)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview7"
+     pagecolor="#505050"
+     bordercolor="#ffffff"
+     borderopacity="1"
+     inkscape:pageshadow="0"
+     inkscape:pageopacity="0"
+     inkscape:pagecheckerboard="1"
+     inkscape:document-units="mm"
+     showgrid="false"
+     inkscape:zoom="6.2217172"
+     inkscape:cx="-11.17055"
+     inkscape:cy="73.532754"
+     inkscape:window-width="2560"
+     inkscape:window-height="1377"
+     inkscape:window-x="-8"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1"
+     inkscape:snap-bbox="true"
+     inkscape:bbox-nodes="false"
+     showguides="false">
+    <inkscape:grid
+       type="xygrid"
+       id="grid9242"
+       originx="-0.2417641"
+       originy="0.037858201" />
+    <sodipodi:guide
+       position="0,27.670126"
+       orientation="0,97.728002"
+       id="guide9244" />
+    <sodipodi:guide
+       position="25.857201,27.670126"
+       orientation="104.58,0"
+       id="guide9246" />
+    <sodipodi:guide
+       position="25.857201,0"
+       orientation="0,-97.728002"
+       id="guide9248" />
+    <sodipodi:guide
+       position="0,0"
+       orientation="-104.58,0"
+       id="guide9250" />
+  </sodipodi:namedview>
+  <defs
+     id="defs2">
+    <marker
+       style="overflow:visible"
+       id="Arrow1Lstart"
+       refX="0.0"
+       refY="0.0"
+       orient="auto"
+       inkscape:stockid="Arrow1Lstart"
+       inkscape:isstock="true">
+      <path
+         transform="scale(0.8) translate(12.5,0)"
+         style="fill-rule:evenodd;fill:context-stroke;stroke:context-stroke;stroke-width:1.0pt"
+         d="M 0.0,0.0 L 5.0,-5.0 L -12.5,0.0 L 5.0,5.0 L 0.0,0.0 z "
+         id="path9852" />
+    </marker>
+    <filter
+       inkscape:label="Fast Crop"
+       inkscape:auto-region="false"
+       inkscape:menu="Fill and Transparency"
+       inkscape:menu-tooltip="Does not filter but adds a filter region"
+       style="color-interpolation-filters:sRGB"
+       id="filter1138">
+      <feComposite
+         in2="SourceGraphic"
+         id="feComposite1136" />
+    </filter>
+  </defs>
+  <g
+     inkscape:label="Calque 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     style="display:inline"
+     transform="translate(-0.2417641,0.0378582)">
+    <polygon
+       class="cls-1"
+       points="117.05,58.5 94.44,88.85 72.72,88.85 108.17,43.97 82.84,1.7 104.35,1.7 119.39,29.23 128.75,44.05 154.16,88.85 132.18,88.85 "
+       id="polygon105"
+       style="fill:#000000;filter:url(#filter1138)"
+       transform="matrix(0.26458333,0,0,0.26458333,-17.902303,1.8181939)" />
+    <path
+       style="fill:#ffffff;stroke:none;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;stroke-miterlimit:4;stroke-dasharray:none;fill-opacity:1"
+       d="M 16.152217,13.451923 13.686301,9.5519643 19.152592,2.2732772 h 5.667375 z"
+       id="path9355" />
+  </g>
+</svg>

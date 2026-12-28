@@ -1,0 +1,89 @@
+body {
+    font-family: var(--font-family-1);
+    overflow: auto;
+}
+
+.ConteneurFlux {
+    display: flex;
+    align-items: center;
+    justify-content: left;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.brique-alerte{
+    border: solid 1px var(--color-primary-light-blue-3);
+    border-radius: var(--border-radius-1);
+    width: 100%;
+    overflow: auto;    
+}
+/*#region ENTETE*/
+.brique-alerte-titre {
+    border-bottom: solid 1px var(--color-primary-light-blue-3);
+    width: 100%;
+    display: inline-flex;
+}
+
+.brique-alerte-titre-compteur{
+    padding: 16px 8px 16px 16px;
+}
+
+.brique-alerte-titre-compteur-cadre{
+    background-color: var(--color-secondary-light-green-1);
+    border-radius: var(--border-radius-1);
+    color: var(--color-primary-light-white-1);
+    font-size: var(--font-size-normal);
+    font-weight: var(--generic-font-weight-light);
+    padding: 4px;
+}
+
+.brique-alerte-titre-texte{
+    padding: 20px 8px 16px 8px;
+    color: var(--color-primary-light-blue-1);
+    font-size: var(--font-size-normal);
+    font-weight: var(--generic-font-weight-light);
+}
+
+.brique-alerte-titre-voir{
+    padding: 20px 16px 16px 8px;
+    margin-left: auto;
+    color: var(--color-secondary-light-green-1);
+    font-size: var(--font-size-normal);
+    font-weight: var(--generic-font-weight-light);
+    cursor: pointer;
+
+}
+/*#endregion*/
+
+/*#region LISTE FLUX*/
+.brique-alerte-data-container{
+    display: inline-flex;
+    -moz-column-count: 3;
+    -webkit-column-count: 3;
+    column-count: 3;
+    column-fill: auto;
+    flex-wrap: wrap;
+    
+}
+
+.brique-alerte-data{
+    width: 29%;
+    padding: 8px 20px;
+    
+    color: var(--color-primary-info-blue-1);
+    font-size: var(--font-size-normal);
+}
+.brique-alerte-data-clic{
+    cursor: pointer;
+    display: inline-flex;
+    column-gap: 8px;
+}
+.brique-alerte-data-compteur{
+    font-weight: var(--generic-font-weight-heavy);
+}
+.brique-alerte-data-texte{
+    font-weight: var(--generic-font-weight-light);
+}
+
+/*#endregion*/
+

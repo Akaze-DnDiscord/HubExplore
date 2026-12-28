@@ -1,0 +1,199 @@
+body {
+    font-family: var(--font-family-1);
+    font-size: var(--font-size-normal);
+}
+
+/*#region Rapport DALKIA*/
+.rapport-container {
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+    padding: 8px 8px;
+    justify-content: center;
+}
+
+/*#region Zone de titre du panel */
+.rapport-titre {
+    display: inline-flex;
+    width: calc(100% - 16px);/*On enlève 16px pour compenser le padding de rapport-box-container*/
+    justify-content: space-between;
+}
+
+.rapport-titre-gauche {
+    display: flex;
+    flex-flow: row;
+}
+.rapport-titre-box {
+    border-radius: var(--border-radius-1);
+    background: linear-gradient(180deg, var(--color-ai-1) 12.5%, var(--color-ai-2) 89.9%);
+    color: var(--color-primary-light-white-1);
+    font-weight: var(--generic-font-weight-heavy);
+    font-size: var(--font-size-smallest);
+    line-height: 18px;
+    letter-spacing: 0.3px;
+    text-align: center;
+    padding: 9px 8px 8px 8px;
+    text-transform: uppercase;
+}
+
+.rapport-titre-label {
+    font-weight: var(--generic-font-weight-heavy);
+    font-size: var(--font-size-big);
+    line-height: 24px;
+    letter-spacing: 0.16px;
+    color: var(--color-primary-light-blue-1);
+    padding: 6px 12px;
+}
+
+.rapport-titre-droite {
+    display: flex;
+    align-self: center;
+}
+.rapport-titre-compteur {
+    background-color: var(--color-grey-9);
+    color:var(--color-grey-8);
+    border-radius: var(--border-radius-1);
+    padding:4px 8px;
+    font-size:var(--font-size-smallest);
+    height: 16px;
+}
+
+/*#endregion*/
+
+/*#region Boite de gauche*/
+.rapport-box-container {
+    display: flex;
+    padding: 16px 16px 16px 0;
+    gap: 16px;
+}
+
+.rapport-box-main {
+    display: flex;
+    flex-direction: column;
+    border: solid 1px var(--color-primary-info-blue-3);
+    border-radius: var(--border-radius-1);
+    padding: 16px;
+    gap: 14px;
+}
+
+.rapport-box-main-titre {
+    font-weight: var(--generic-font-weight-heavy);
+    font-size: var(--font-size-normal);
+    line-height: 21px;
+    letter-spacing: 0.14px;
+    color: var(--color-primary-light-blue-1);
+}
+
+.rapport-box-main-sous-titre {
+    font-weight: var(--generic-font-weight-lightest);
+    font-size: var(--font-size-normal);
+    line-height: 22px;
+    letter-spacing: 0.39px;
+    vertical-align: middle;
+    color: var(--color-grey-7);
+}
+
+.rapport-box-main-step {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.step-container {
+    display: inline-flex;
+}
+
+.step-nombre, .step-nombre-actif {
+    --fa-primary-color: var(--color-primary-light-blue-1);
+    --fa-secondary-color: var(--color-secondary-light-green-3);
+    font-size: var(--font-size-big-1);
+    align-content: center;
+    padding-right: 8px;
+}
+
+.step-nombre-cadre {
+    border-radius: 50%;
+    border: solid 1px transparent;
+    width: 24px;
+    text-align: center;
+}
+
+.step-nombre-actif .step-nombre-cadre {
+    border: solid 1px var(--color-secondary-light-green-1);
+}
+
+.step-titre, .step-titre-actif {
+    font-weight: var(--generic-font-weight-heavy);
+    font-size: var(--font-size-normal);
+    line-height: 22px;
+    letter-spacing: 0.39px;
+    vertical-align: middle;
+    color: var(--color-primary-light-blue-1);
+}
+
+.step-titre-actif {
+    color: var(--color-secondary-light-green-1);
+}
+
+.step-sous-titre {
+    font-weight: var(--generic-font-weight-lightest);
+    font-size: var(--font-size-normal);
+    line-height: 22px;
+    letter-spacing: 0.39px;
+    vertical-align: middle;
+    color: var(--color-grey-7);
+}
+/*#endregion*/
+
+/*#region Boite de droite*/
+.rapport-box-complement {
+    border: solid 1px var(--color-primary-info-blue-3);
+    border-radius: var(--border-radius-1);
+    padding: 16px;
+    height: fit-content;
+}
+
+.complement-titre {
+    font-weight: var(--generic-font-weight-heavy);
+    font-size: var(--font-size-normal);
+    line-height: 21px;
+    letter-spacing: 0.14px;
+    color: var(--color-primary-light-blue-1);
+}
+
+.complement-liste-container {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.liste-ligne {
+    display: flex;
+    flex-direction: row;
+    gap: 12px;
+    padding-top: 8px;
+}
+
+.liste-picto {
+    color: var(--color-secondary-light-green-1);
+}
+
+.liste-label {
+    font-weight: var(--generic-font-weight-lightest);
+    font-size: var(--font-size-normal);
+    line-height: 22px;
+    letter-spacing: 0.39px;
+    vertical-align: middle;
+    color: var(--color-grey-7);
+}
+/*#endregion*/
+
+/*#region Boite bouton*/
+.rapport-bouton {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+/*#endregion*/
+
+/*#endregion*/

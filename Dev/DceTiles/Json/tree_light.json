@@ -1,0 +1,1317 @@
+{
+    "items":[      
+      {
+        "UniqueId": "f768885b-cb10-4496-8346-a85fd767c92f",
+        "Nom": "AWS-MPI-1197658-LOT-3",
+        "Enfant": [
+          {
+            "UniqueId": "f6efbcc1-cbc4-4e5a-88f3-b2d98a95f454",
+            "Nom": "AC22STIS049_LOT 03",
+            "Enfant": [
+              {
+                "UniqueId": "c0864c66-f505-4a8e-b61d-aaec0639f95e",
+                "Nom": "CCTP_Annexes",
+                "Enfant": [
+                  {
+                    "UniqueId": "5521e9be-4d5d-47fb-b204-dbd1a468e609",
+                    "Nom": "DATA SDT ELE Pellegrin",
+                    "Enfant": [
+                      {
+                        "UniqueId": "9985bedc-c13f-4d77-b235-ae98b8538f9d",
+                        "Nom": "03PCTH01_FDP-LOCAUX-ELEC-A3.pdf",
+                        "Enfant": [],
+                        "HasFileDescendant": false
+                      },
+                      {
+                        "UniqueId": "5abaa6f8-e667-42e4-aee0-399aae684722",
+                        "Nom": "03PCTHS1_FDP-LOCAUX-ELEC-A3.pdf",
+                        "Enfant": [],
+                        "HasFileDescendant": false
+                      },
+                      {
+                        "UniqueId": "4922a2a0-e588-416e-aed4-f909c0dd2c3b",
+                        "Nom": "03PCTHTE_FDP-LOCAUX-ELEC-A3.pdf",
+                        "Enfant": [],
+                        "HasFileDescendant": false
+                      },
+                      {
+                        "UniqueId": "d4d2813f-edb9-4c19-a27e-6f8f4876041d",
+                        "Nom": "03PIMS00_FDP-TGBT-A3.pdf",
+                        "Enfant": [],
+                        "HasFileDescendant": false
+                      },
+                      {
+                        "UniqueId": "51e7efd1-45be-4732-bbb4-9ce789dafd15",
+                        "Nom": "03PMATS1_FDP-LOCAUX-ELEC-T8-A3.pdf",
+                        "Enfant": [],
+                        "HasFileDescendant": false
+                      },
+                      {
+                        "UniqueId": "ee4086ca-59f4-4150-b8d5-1fce66984dd4",
+                        "Nom": "03PPEDS1_FDP-LOCAUX-ELEC-T11-A3.pdf",
+                        "Enfant": [],
+                        "HasFileDescendant": false
+                      },
+                      {
+                        "UniqueId": "e4a0a47f-67a2-4439-b249-d3e4e109e7b6",
+                        "Nom": "03PPOUS1_FDP-LOCAUX-ELEC-T2-A3.pdf",
+                        "Enfant": [],
+                        "HasFileDescendant": false
+                      },
+                      {
+                        "UniqueId": "5d24a621-67f9-492e-a36f-2773bc799315",
+                        "Nom": "03PSGES1_FDP-ASI-TGBT-A3.pdf",
+                        "Enfant": [],
+                        "HasFileDescendant": false
+                      },
+                      {
+                        "UniqueId": "10e2bfc2-f326-414e-a409-9819c5fd8378",
+                        "Nom": "03PSTEE1_FDP-TGBT-A3.pdf",
+                        "Enfant": [],
+                        "HasFileDescendant": false
+                      },
+                      {
+                        "UniqueId": "2950bea5-6844-492f-9e59-62cbf39e37d2",
+                        "Nom": "03PTON00_FDP-LOCAUX-ELEC-T3-A3.pdf",
+                        "Enfant": [],
+                        "HasFileDescendant": false
+                      },
+                      {
+                        "UniqueId": "f25944e5-986e-4849-a335-407d351d631b",
+                        "Nom": "03PTRI13_FDP-ASI-A3.pdf",
+                        "Enfant": [],
+                        "HasFileDescendant": false
+                      },
+                      {
+                        "UniqueId": "59046c4a-2e25-43f1-9d12-782af6a3a898",
+                        "Nom": "03PTRIS1_FDP-LOCAUX-ELEC-T7-A3.pdf",
+                        "Enfant": [],
+                        "HasFileDescendant": false
+                      },
+                      {
+                        "UniqueId": "9d16ddf5-45d5-46b0-bcf6-e8bf616eb8ed",
+                        "Nom": "03PUNDS1_FDP-LOCAUX-ELEC-T12-A3.pdf",
+                        "Enfant": [],
+                        "HasFileDescendant": false
+                      },
+                      {
+                        "UniqueId": "942ea4f4-ccd7-4d60-9b90-80d807cf112f",
+                        "Nom": "03PURBS1_FDP-LOCAUX-ELEC-T14-A3.pdf",
+                        "Enfant": [],
+                        "HasFileDescendant": false
+                      },
+                      {
+                        "UniqueId": "ff46c4d4-3c42-4bf0-8f75-ecc5e0b76bee",
+                        "Nom": "03PUSNS1_FDP-LOCAUX-ELEC-T9-A3.pdf",
+                        "Enfant": [],
+                        "HasFileDescendant": false
+                      },
+                      {
+                        "UniqueId": "5b473799-1a10-4933-94d4-1ec233fcdacf",
+                        "Nom": "20191122.AF-HTBT CHU Pellegrin.pdf",
+                        "Enfant": [],
+                        "HasFileDescendant": false
+                      },
+                      {
+                        "UniqueId": "9e070370-565e-4575-b837-2fdc03729258",
+                        "Nom": "ANNEXE A LOT 01-A.docx",
+                        "Enfant": [],
+                        "HasFileDescendant": false
+                      },
+                      {
+                        "UniqueId": "cc435773-23d5-4c93-bbcb-3d82347ff93f",
+                        "Nom": "CCTP LOT 01-A 01-B & 01-C  18-STI-S-GA-06.doc",
+                        "Enfant": [],
+                        "HasFileDescendant": false
+                      },
+                      {
+                        "UniqueId": "88555ef7-70ab-4d4a-b02b-6e815c432871",
+                        "Nom": "CHU pellegrin - Convention exploitation Octobre 2005.pdf",
+                        "Enfant": [],
+                        "HasFileDescendant": false
+                      },
+                      {
+                        "UniqueId": "0177bfd0-a163-49f5-ae20-57afd2f24160",
+                        "Nom": "Etude de sélectivité EFICAM- 18YMO0702-PELLEGRIN-C.PDF",
+                        "Enfant": [],
+                        "HasFileDescendant": false
+                      },
+                      {
+                        "UniqueId": "b7bdf6c3-2a10-4eed-8a6b-9f10f9ccecbb",
+                        "Nom": "Nouveau CHU_ 2 décembre 2021_CTE_consultation.pptx",
+                        "Enfant": [],
+                        "HasFileDescendant": false
+                      },
+                      {
+                        "UniqueId": "14ad33df-c371-40c0-89b5-d57d9d4b6f00",
+                        "Nom": "plot.log",
+                        "Enfant": [],
+                        "HasFileDescendant": false
+                      },
+                      {
+                        "UniqueId": "68676543-1b05-4965-8dbd-9a91993ed7dd",
+                        "Nom": "Synoptique CHU GHP PEL_MAJ Cellule 43 EC.pdf",
+                        "Enfant": [],
+                        "HasFileDescendant": false
+                      },
+                      {
+                        "UniqueId": "b11df914-584f-418b-b65b-9f16ec3b834b",
+                        "Nom": "Thumbs.db",
+                        "Enfant": [],
+                        "HasFileDescendant": false
+                      }
+                    ],
+                    "HasFileDescendant": true
+                  },
+                  {
+                    "UniqueId": "18100c04-afd1-4809-9ecb-e3ee32c00ed2",
+                    "Nom": "Chaufferie Perrens",
+                    "Enfant": [
+                      {
+                        "UniqueId": "0e988de6-c1f4-490c-8033-ed70faa3071e",
+                        "Nom": "Analyses fonctionnelles",
+                        "Enfant": [
+                          {
+                            "UniqueId": "c025ff3b-325b-4ec4-a3c3-2fdc0cf22d46",
+                            "Nom": "GNT_200_PLP_12971_E_PID Chaufferie Charles Perrens (3) (1) (2).pdf",
+                            "Enfant": [],
+                            "HasFileDescendant": false
+                          },
+                          {
+                            "UniqueId": "1238920c-f21c-43a7-b5e3-8f70cc841786",
+                            "Nom": "GNT_201_PLP_12971_F_PID Sous-station Charles Perrens (2).pdf",
+                            "Enfant": [],
+                            "HasFileDescendant": false
+                          },
+                          {
+                            "UniqueId": "d9e1a5d5-84dd-4a71-8ce3-e70361e192ec",
+                            "Nom": "GNT_202_PLP_12971_C_PID Sous-station Pellegrin (4) (1) (4).pdf",
+                            "Enfant": [],
+                            "HasFileDescendant": false
+                          },
+                          {
+                            "UniqueId": "5c8f4e42-62a5-4e13-aa23-703cee183db3",
+                            "Nom": "GNT_905_DMP_12971_01_Analyse fonctionnelle.pdf",
+                            "Enfant": [],
+                            "HasFileDescendant": false
+                          },
+                          {
+                            "UniqueId": "47111f7b-035d-452b-b7be-fcf34b568bb9",
+                            "Nom": "GNT_908_DMP_12971_J_SCHEMA ARCHITECTURE (1).PDF",
+                            "Enfant": [],
+                            "HasFileDescendant": false
+                          },
+                          {
+                            "UniqueId": "64353fcc-11e8-476a-a592-3a7231a95563",
+                            "Nom": "analyse fonctionnelle chaud.pdf",
+                            "Enfant": [],
+                            "HasFileDescendant": false
+                          },
+                          {
+                            "UniqueId": "7c27fd91-8311-49e2-8404-645051c5e961",
+                            "Nom": "analyse fonctionnelle froid.pdf",
+                            "Enfant": [],
+                            "HasFileDescendant": false
+                          },
+                          {
+                            "UniqueId": "8d14d076-1486-4923-8848-a700956b8ff3",
+                            "Nom": "Banalyse fonctionnelle URB.pdf",
+                            "Enfant": [],
+                            "HasFileDescendant": false
+                          }
+                        ],
+                        "HasFileDescendant": true
+                      }
+                    ],
+                    "HasFileDescendant": true
+                  },
+                  {
+                    "UniqueId": "d3dacd4d-d826-4be3-a36d-2c23d06a7b98",
+                    "Nom": "le Peugue",
+                    "Enfant": [
+                      {
+                        "UniqueId": "2a3c11d8-9f0b-4018-a861-adfb129bd7e5",
+                        "Nom": "CHU LE PEUGUE une opportunité energétique 14042015.pdf",
+                        "Enfant": [],
+                        "HasFileDescendant": false
+                      },
+                      {
+                        "UniqueId": "7a34e195-c8df-418e-be49-066a090fbcdc",
+                        "Nom": "desktop.ini",
+                        "Enfant": [],
+                        "HasFileDescendant": false
+                      },
+                      {
+                        "UniqueId": "fbd0441b-5ea1-48ae-987d-8094b3afeb11",
+                        "Nom": "peugue mise a jour avec barre nord.pdf",
+                        "Enfant": [],
+                        "HasFileDescendant": false
+                      }
+                    ],
+                    "HasFileDescendant": true
+                  },
+                  {
+                    "UniqueId": "b3e113e8-c63f-47cb-955c-0a2c181c7618",
+                    "Nom": "Pellegrin",
+                    "Enfant": [
+                      {
+                        "UniqueId": "b6ab6ba9-eede-4067-b3af-503a90cddebc",
+                        "Nom": "Analyses fonctionnelles",
+                        "Enfant": [
+                          {
+                            "UniqueId": "c17768b3-da95-4053-bf9e-cc66c47c5683",
+                            "Nom": "GNT_200_PLP_12971_E_PID Chaufferie Charles Perrens (3) (1) (2).pdf",
+                            "Enfant": [],
+                            "HasFileDescendant": false
+                          },
+                          {
+                            "UniqueId": "cd8314e1-28b2-4c74-9190-b2895b01def6",
+                            "Nom": "GNT_201_PLP_12971_F_PID Sous-station Charles Perrens (2).pdf",
+                            "Enfant": [],
+                            "HasFileDescendant": false
+                          },
+                          {
+                            "UniqueId": "065b9f54-cf7d-4558-8dfb-d846443c6560",
+                            "Nom": "GNT_202_PLP_12971_C_PID Sous-station Pellegrin (4) (1) (4).pdf",
+                            "Enfant": [],
+                            "HasFileDescendant": false
+                          },
+                          {
+                            "UniqueId": "c225f780-c966-4795-9daa-38afcccf6ce7",
+                            "Nom": "GNT_905_DMP_12971_01_Analyse fonctionnelle.pdf",
+                            "Enfant": [],
+                            "HasFileDescendant": false
+                          },
+                          {
+                            "UniqueId": "75e78686-e0d9-49c6-9d92-97e58fc9ddc3",
+                            "Nom": "GNT_908_DMP_12971_J_SCHEMA ARCHITECTURE (1).PDF",
+                            "Enfant": [],
+                            "HasFileDescendant": false
+                          },
+                          {
+                            "UniqueId": "1a83f26b-b8ca-442b-a874-4aeaaee22512",
+                            "Nom": "analyse fonctionnelle chaud.pdf",
+                            "Enfant": [],
+                            "HasFileDescendant": false
+                          },
+                          {
+                            "UniqueId": "35692a56-71a6-471a-a949-22f7d8310fc4",
+                            "Nom": "analyse fonctionnelle froid.pdf",
+                            "Enfant": [],
+                            "HasFileDescendant": false
+                          },
+                          {
+                            "UniqueId": "a060992a-4ae3-4693-97b4-7f7542b2f541",
+                            "Nom": "Banalyse fonctionnelle URB.pdf",
+                            "Enfant": [],
+                            "HasFileDescendant": false
+                          }
+                        ],
+                        "HasFileDescendant": true
+                      },
+                      {
+                        "UniqueId": "2d0cc179-bdc7-4b67-8c89-13be193ba04f",
+                        "Nom": "CT et SST",
+                        "Enfant": [
+                          {
+                            "UniqueId": "147bb62e-63d2-41f7-8877-498afd1059ff",
+                            "Nom": "PELLEGRIN CTH Schémas de principe A0",
+                            "Enfant": [
+                              {
+                                "UniqueId": "139b6d7f-faed-4a6d-8c06-d0b81defa599",
+                                "Nom": "PELLEGRIN CTH-01 Production de chaleur.pdf",
+                                "Enfant": [],
+                                "HasFileDescendant": false
+                              },
+                              {
+                                "UniqueId": "ec18db1b-f876-4655-a43b-65c963ff7d7b",
+                                "Nom": "PELLEGRIN CTH-02 Production d'eau glacée.pdf",
+                                "Enfant": [],
+                                "HasFileDescendant": false
+                              },
+                              {
+                                "UniqueId": "677c64e1-7377-45ff-ad8f-1286d656ccd0",
+                                "Nom": "Thumbs.db",
+                                "Enfant": [],
+                                "HasFileDescendant": false
+                              }
+                            ],
+                            "HasFileDescendant": true
+                          },
+                          {
+                            "UniqueId": "82312e99-dc17-4076-8cb4-0d54a4f6ef50",
+                            "Nom": "PELLEGRIN CTH Tableaux matériel carnet A4",
+                            "Enfant": [
+                              {
+                                "UniqueId": "2b2e923a-5c13-4435-94ac-45c9a0f3423e",
+                                "Nom": "CTH-11 Tableau matériel.pdf",
+                                "Enfant": [],
+                                "HasFileDescendant": false
+                              },
+                              {
+                                "UniqueId": "1bd7f2cb-3c39-47d7-82ea-f907d517bbcb",
+                                "Nom": "CTH-11-1 Tableau matériel.pdf",
+                                "Enfant": [],
+                                "HasFileDescendant": false
+                              },
+                              {
+                                "UniqueId": "e69db3f6-4fd1-4d6a-bf45-1fae82f1e192",
+                                "Nom": "CTH-11-2 Tableau matériel.pdf",
+                                "Enfant": [],
+                                "HasFileDescendant": false
+                              },
+                              {
+                                "UniqueId": "3272acc1-955b-4469-97ce-add32b87424e",
+                                "Nom": "CTH-11-3 Tableau matériel.pdf",
+                                "Enfant": [],
+                                "HasFileDescendant": false
+                              },
+                              {
+                                "UniqueId": "88f933bf-6a53-4bb8-a474-c75606b30be4",
+                                "Nom": "CTH-11-4 Tableau matériel.pdf",
+                                "Enfant": [],
+                                "HasFileDescendant": false
+                              },
+                              {
+                                "UniqueId": "ed60f65b-39b3-4a21-b107-494bef40bb82",
+                                "Nom": "CTH-11-5 Tableau matériel.pdf",
+                                "Enfant": [],
+                                "HasFileDescendant": false
+                              },
+                              {
+                                "UniqueId": "af4fde9f-5b5f-4d08-b989-c81330e23e5a",
+                                "Nom": "CTH-12-1 Tableau matériel.pdf",
+                                "Enfant": [],
+                                "HasFileDescendant": false
+                              },
+                              {
+                                "UniqueId": "b595907b-fc63-4325-b83e-bf742488ad0c",
+                                "Nom": "CTH-12-2 Tableau matériel.pdf",
+                                "Enfant": [],
+                                "HasFileDescendant": false
+                              },
+                              {
+                                "UniqueId": "abf8963f-3087-4c5b-b216-d58cf06d580c",
+                                "Nom": "CTH-13-1 Tableau matériel.pdf",
+                                "Enfant": [],
+                                "HasFileDescendant": false
+                              },
+                              {
+                                "UniqueId": "b8e84526-64ab-4b0a-8f35-572ddce82256",
+                                "Nom": "CTH-13-2 Tableau matériel.pdf",
+                                "Enfant": [],
+                                "HasFileDescendant": false
+                              },
+                              {
+                                "UniqueId": "d4df11dd-f12f-4895-a427-51d736f38f74",
+                                "Nom": "CTH-14 Tableau matériel.pdf",
+                                "Enfant": [],
+                                "HasFileDescendant": false
+                              },
+                              {
+                                "UniqueId": "cb31dba5-a4f7-4c1d-b318-1b2a3b97a721",
+                                "Nom": "CTH-15 Tableau matériel.pdf",
+                                "Enfant": [],
+                                "HasFileDescendant": false
+                              },
+                              {
+                                "UniqueId": "f3a1e05d-0edf-402c-a252-63b8c3a91757",
+                                "Nom": "CTH-16 Tableau matériel.pdf",
+                                "Enfant": [],
+                                "HasFileDescendant": false
+                              },
+                              {
+                                "UniqueId": "0226ece8-21d2-4dbd-87e3-af4c81581ee7",
+                                "Nom": "CTH-21-1 Tableau matériel.pdf",
+                                "Enfant": [],
+                                "HasFileDescendant": false
+                              },
+                              {
+                                "UniqueId": "10852c2e-70b1-488f-89d4-44277e5b0a70",
+                                "Nom": "CTH-21-2 Tableau matériel.pdf",
+                                "Enfant": [],
+                                "HasFileDescendant": false
+                              },
+                              {
+                                "UniqueId": "8b25a5a3-5faf-4121-b0ee-4a49e3caaa34",
+                                "Nom": "CTH-21-3 Tableau matériel.pdf",
+                                "Enfant": [],
+                                "HasFileDescendant": false
+                              },
+                              {
+                                "UniqueId": "9b8b379e-a372-4980-91f8-1fbaeb779f66",
+                                "Nom": "CTH-21-4 Tableau matériel.pdf",
+                                "Enfant": [],
+                                "HasFileDescendant": false
+                              },
+                              {
+                                "UniqueId": "95277c43-1311-4f4d-b8d4-0b5f0bb075f0",
+                                "Nom": "CTH-21-5 Tableau matériel.pdf",
+                                "Enfant": [],
+                                "HasFileDescendant": false
+                              },
+                              {
+                                "UniqueId": "55e93045-8e6b-4130-a1b4-81f450df1c76",
+                                "Nom": "CTH-21-6 Tableau matériel.pdf",
+                                "Enfant": [],
+                                "HasFileDescendant": false
+                              },
+                              {
+                                "UniqueId": "cc581be1-a9b9-4737-8ea6-6ed6dfe8fad8",
+                                "Nom": "CTH-22 Tableau matériel.pdf",
+                                "Enfant": [],
+                                "HasFileDescendant": false
+                              },
+                              {
+                                "UniqueId": "69acff6e-bfa8-46c1-9da9-c583018e7f3d",
+                                "Nom": "CTH-23 Tableau matériel.pdf",
+                                "Enfant": [],
+                                "HasFileDescendant": false
+                              }
+                            ],
+                            "HasFileDescendant": true
+                          },
+                          {
+                            "UniqueId": "0ad7ddba-fdf9-474d-9a97-a66a5b33b755",
+                            "Nom": "Pompes centrale thermique 20160711.pdf",
+                            "Enfant": [],
+                            "HasFileDescendant": false
+                          },
+                          {
+                            "UniqueId": "eaf6d4c2-c955-4d97-848a-ae4ea8c0bc1b",
+                            "Nom": "Rendu final",
+                            "Enfant": [
+                              {
+                                "UniqueId": "b4cd732d-6560-4569-9fe2-90661fdd550f",
+                                "Nom": "Fiches",
+                                "Enfant": [
+                                  {
+                                    "UniqueId": "fb08d86e-0ea2-450f-ab1e-6e2045afbaea",
+                                    "Nom": "07 - Tripode - Fiche diag.pdf",
+                                    "Enfant": [],
+                                    "HasFileDescendant": false
+                                  },
+                                  {
+                                    "UniqueId": "2ab0249b-09c5-4088-b066-f0b854987549",
+                                    "Nom": "08 - Administration - Fiche diag.pdf",
+                                    "Enfant": [],
+                                    "HasFileDescendant": false
+                                  },
+                                  {
+                                    "UniqueId": "054814b3-c6ba-4440-b680-0f5e17593a61",
+                                    "Nom": "15+43 - Neurologie - Fiche diag.pdf",
+                                    "Enfant": [],
+                                    "HasFileDescendant": false
+                                  },
+                                  {
+                                    "UniqueId": "9454c252-a3fa-4421-b39e-0ae278a063be",
+                                    "Nom": "16 - Cuisine - Fiche diag.pdf",
+                                    "Enfant": [],
+                                    "HasFileDescendant": false
+                                  },
+                                  {
+                                    "UniqueId": "fe6a3f2d-28f9-4740-8d10-f1508d959328",
+                                    "Nom": "17 - UNDR - Fiche diag.pdf",
+                                    "Enfant": [],
+                                    "HasFileDescendant": false
+                                  },
+                                  {
+                                    "UniqueId": "4a0a2946-639e-4a4e-a6c0-2831a9d1cb5b",
+                                    "Nom": "20 - Pédiatrique - Fiche diag.pdf",
+                                    "Enfant": [],
+                                    "HasFileDescendant": false
+                                  },
+                                  {
+                                    "UniqueId": "8997418b-ac13-4ced-98e5-c416fd00f5fd",
+                                    "Nom": "28 - Ateliers 1 - Fiche diag.pdf",
+                                    "Enfant": [],
+                                    "HasFileDescendant": false
+                                  },
+                                  {
+                                    "UniqueId": "1c4f5e08-7a7b-4657-9144-437642d184b6",
+                                    "Nom": "29 - Ateliers 2 - Fiche diag.pdf",
+                                    "Enfant": [],
+                                    "HasFileDescendant": false
+                                  },
+                                  {
+                                    "UniqueId": "ea98c4a8-9cdf-4e64-a2bf-ad9e8eb55e15",
+                                    "Nom": "34 - Crèche - Fiche diag.pdf",
+                                    "Enfant": [],
+                                    "HasFileDescendant": false
+                                  },
+                                  {
+                                    "UniqueId": "9bd332a9-cf0e-4f84-ba4e-61ee9e7a54f3",
+                                    "Nom": "37 - Tondu - Fiche diag.pdf",
+                                    "Enfant": [],
+                                    "HasFileDescendant": false
+                                  },
+                                  {
+                                    "UniqueId": "8de2bb3f-3521-4541-96fb-2807113ff4dd",
+                                    "Nom": "49 - Traumatologie - Fiche diag.pdf",
+                                    "Enfant": [],
+                                    "HasFileDescendant": false
+                                  },
+                                  {
+                                    "UniqueId": "d979a0ba-a842-4f6d-8d20-79747933556f",
+                                    "Nom": "61 - LFD - Fiche diag.pdf",
+                                    "Enfant": [],
+                                    "HasFileDescendant": false
+                                  },
+                                  {
+                                    "UniqueId": "80b71cc0-238e-44fa-ae79-aee68265f928",
+                                    "Nom": "62 - ESF - Fiche diag.pdf",
+                                    "Enfant": [],
+                                    "HasFileDescendant": false
+                                  }
+                                ],
+                                "HasFileDescendant": true
+                              },
+                              {
+                                "UniqueId": "d902ab71-4dc0-4274-a171-ec9852dddebe",
+                                "Nom": "schémas de principe",
+                                "Enfant": [
+                                  {
+                                    "UniqueId": "cc9476a4-e290-48b6-b784-3cd95523d0ab",
+                                    "Nom": "2019-21 Pellegrin_Folio A4_CTH_20211129.pdf",
+                                    "Enfant": [],
+                                    "HasFileDescendant": false
+                                  },
+                                  {
+                                    "UniqueId": "151150b1-d932-4369-a0f3-e34cc0492023",
+                                    "Nom": "2019-21 Pellegrin_Folio A4_SST_20220112.pdf",
+                                    "Enfant": [],
+                                    "HasFileDescendant": false
+                                  },
+                                  {
+                                    "UniqueId": "1fee32e5-2949-4f2e-abd9-ed9fe5bb1580",
+                                    "Nom": "2019-21 Pellegrin_Folio EC A4_SST BT n°07_20211129.pdf",
+                                    "Enfant": [],
+                                    "HasFileDescendant": false
+                                  },
+                                  {
+                                    "UniqueId": "64f124d7-95d3-439d-8f91-6bc8929711b7",
+                                    "Nom": "2019-21 Pellegrin_Folio EG A4_SST BT n°07_20211129.pdf",
+                                    "Enfant": [],
+                                    "HasFileDescendant": false
+                                  }
+                                ],
+                                "HasFileDescendant": true
+                              },
+                              {
+                                "UniqueId": "25b8b6c7-2417-4e9b-ae86-b2f5cf36b031",
+                                "Nom": "Synthèse chiffrage schéma directeur.pdf",
+                                "Enfant": [],
+                                "HasFileDescendant": false
+                              },
+                              {
+                                "UniqueId": "f15378d0-daf2-4375-aa60-525098c6f7a6",
+                                "Nom": "Synthèses SST.pdf",
+                                "Enfant": [],
+                                "HasFileDescendant": false
+                              }
+                            ],
+                            "HasFileDescendant": true
+                          },
+                          {
+                            "UniqueId": "e72c8720-f27d-4447-b2e7-527da28c6650",
+                            "Nom": "Tripode",
+                            "Enfant": [
+                              {
+                                "UniqueId": "f1116955-2ca6-463b-a67c-1ec4f3cbf60f",
+                                "Nom": "Consommations éléctrique site.xlsx",
+                                "Enfant": [],
+                                "HasFileDescendant": false
+                              },
+                              {
+                                "UniqueId": "38caacf7-11d7-43d7-98a2-ff45d4441fa6",
+                                "Nom": "ECBT n°07 folio.pdf",
+                                "Enfant": [],
+                                "HasFileDescendant": false
+                              },
+                              {
+                                "UniqueId": "e72cf675-3a2e-450b-bd94-15e746483a73",
+                                "Nom": "ECBT n°07.pdf",
+                                "Enfant": [],
+                                "HasFileDescendant": false
+                              },
+                              {
+                                "UniqueId": "1d9628e4-b71e-4c2d-87ec-051045a3aaf0",
+                                "Nom": "ECBT n°07_Ailes.pdf",
+                                "Enfant": [],
+                                "HasFileDescendant": false
+                              },
+                              {
+                                "UniqueId": "a5a41005-834d-466e-bac6-2f8830e05358",
+                                "Nom": "ECBT n°07_Etages.pdf",
+                                "Enfant": [],
+                                "HasFileDescendant": false
+                              },
+                              {
+                                "UniqueId": "67345e7c-673e-40a5-b094-770be07f4007",
+                                "Nom": "EGBT n°07.pdf",
+                                "Enfant": [],
+                                "HasFileDescendant": false
+                              },
+                              {
+                                "UniqueId": "0ed16bb8-979a-4d5f-946c-30e5e800ccf6",
+                                "Nom": "EGBT n°07_Ailes.pdf",
+                                "Enfant": [],
+                                "HasFileDescendant": false
+                              },
+                              {
+                                "UniqueId": "ef77fdb5-6d16-498d-a660-d326a7746303",
+                                "Nom": "EGBT n°07_Etages.pdf",
+                                "Enfant": [],
+                                "HasFileDescendant": false
+                              },
+                              {
+                                "UniqueId": "813b7123-37a4-4e63-93a6-22240699b30a",
+                                "Nom": "EGBT n°07_folio.pdf",
+                                "Enfant": [],
+                                "HasFileDescendant": false
+                              },
+                              {
+                                "UniqueId": "13b825d1-e3bc-46c1-ad88-76ba08ddcd18",
+                                "Nom": "MAJ Synoptique Tripode.pdf",
+                                "Enfant": [],
+                                "HasFileDescendant": false
+                              }
+                            ],
+                            "HasFileDescendant": true
+                          }
+                        ],
+                        "HasFileDescendant": true
+                      },
+                      {
+                        "UniqueId": "6fa6f125-5466-40ec-ba0c-7bc5eddb158f",
+                        "Nom": "DOE CVC URB",
+                        "Enfant": [
+                          {
+                            "UniqueId": "e1a0ba0d-d533-4716-9893-041804900bea",
+                            "Nom": "DOE PLAN D'EXECUTION CVC PLB FME_CVC 28_C.pdf",
+                            "Enfant": [],
+                            "HasFileDescendant": false
+                          },
+                          {
+                            "UniqueId": "ea6bed0c-30bf-4b21-b633-b876e30aa558",
+                            "Nom": "DOE PLAN D'EXECUTION CVC PLB FME_CVC 29_C.pdf",
+                            "Enfant": [],
+                            "HasFileDescendant": false
+                          }
+                        ],
+                        "HasFileDescendant": true
+                      },
+                      {
+                        "UniqueId": "fd978bd1-8458-4bb7-a16a-0c68d97e6ae3",
+                        "Nom": "listing CTA-VC",
+                        "Enfant": [
+                          {
+                            "UniqueId": "ecb01fa5-3344-47de-90ad-6992ab993eeb",
+                            "Nom": "LISTING CTA 11  10 2022.xls",
+                            "Enfant": [],
+                            "HasFileDescendant": false
+                          },
+                          {
+                            "UniqueId": "ac332ed8-f8b7-425a-8ea8-6a1d0f0acc41",
+                            "Nom": "Recensement vtc pellegrin + URB.xls",
+                            "Enfant": [],
+                            "HasFileDescendant": false
+                          }
+                        ],
+                        "HasFileDescendant": true
+                      },
+                      {
+                        "UniqueId": "409ed7f0-f264-4d06-b66c-af8802d88592",
+                        "Nom": "marché expl chauff-froid",
+                        "Enfant": [
+                          {
+                            "UniqueId": "527a59e7-cac7-4244-bdbe-6cc71ff512c9",
+                            "Nom": "ADDITIF CCTP contrat CHU.docx",
+                            "Enfant": [],
+                            "HasFileDescendant": false
+                          },
+                          {
+                            "UniqueId": "d01ee2df-58c8-4485-bd65-e78967421cfd",
+                            "Nom": "ADDITIF CCTP contrat CHU.pdf",
+                            "Enfant": [],
+                            "HasFileDescendant": false
+                          },
+                          {
+                            "UniqueId": "8d6937e8-235b-4647-bb6d-0b698a82b500",
+                            "Nom": "AE CHU annexe.xlsx",
+                            "Enfant": [],
+                            "HasFileDescendant": false
+                          },
+                          {
+                            "UniqueId": "8fbbe7a5-07df-4eac-88ee-8de14aa85ce9",
+                            "Nom": "CCTP annexe 10 PID sous station CHU -biomasse.pdf",
+                            "Enfant": [],
+                            "HasFileDescendant": false
+                          },
+                          {
+                            "UniqueId": "ef61c839-c4d2-4824-b68e-3e678110f684",
+                            "Nom": "CCTP annexe 11 Audit Pellegrin 052014.pdf",
+                            "Enfant": [],
+                            "HasFileDescendant": false
+                          },
+                          {
+                            "UniqueId": "943a5be0-7322-402e-b443-24b8340a71ae",
+                            "Nom": "CCTP annexe 11 DIAGNOSTIC eau glacée.pdf",
+                            "Enfant": [],
+                            "HasFileDescendant": false
+                          },
+                          {
+                            "UniqueId": "ae902dfe-d8c2-40f5-a3ac-abbc46bc2b2a",
+                            "Nom": "CCTP annexe 11 etude IDEX CHUPellegrin.pdf",
+                            "Enfant": [],
+                            "HasFileDescendant": false
+                          },
+                          {
+                            "UniqueId": "c00d484f-f6d8-4819-b36c-bf80a07ab13e",
+                            "Nom": "CCTP annexe 11 P00A03R4@chu-bordeaux.fr_20150710_134627.pdf",
+                            "Enfant": [],
+                            "HasFileDescendant": false
+                          },
+                          {
+                            "UniqueId": "73769970-5ea4-43bf-b53f-1bac85838365",
+                            "Nom": "CCTP annexe 6 ICPE chaufferie.pdf",
+                            "Enfant": [],
+                            "HasFileDescendant": false
+                          },
+                          {
+                            "UniqueId": "da94013f-91db-4a1c-82d9-eb2e3d55e658",
+                            "Nom": "CCTP annexe 7 TAR.pdf",
+                            "Enfant": [],
+                            "HasFileDescendant": false
+                          },
+                          {
+                            "UniqueId": "bc1b3066-b70b-4719-9695-ade654e3f5c8",
+                            "Nom": "CCTP annexe 8 gamme P2.pdf",
+                            "Enfant": [],
+                            "HasFileDescendant": false
+                          },
+                          {
+                            "UniqueId": "f779a710-f98e-418c-a69c-4afcfa284b4d",
+                            "Nom": "CCTP contrat CHU.docx",
+                            "Enfant": [],
+                            "HasFileDescendant": false
+                          },
+                          {
+                            "UniqueId": "46b78d71-7d27-4b43-99ab-e7f2416e1dfa",
+                            "Nom": "CCTP contrat CHU.pdf",
+                            "Enfant": [],
+                            "HasFileDescendant": false
+                          }
+                        ],
+                        "HasFileDescendant": true
+                      },
+                      {
+                        "UniqueId": "d38c2342-6bfa-49a9-88d9-77b2cbf30165",
+                        "Nom": "plan de réseau et SST",
+                        "Enfant": [
+                          {
+                            "UniqueId": "19871f9d-bd52-4aab-911c-45d39df7358d",
+                            "Nom": "03PDOM_FDP DOMAINE REPERAGE POSTES ET SOUS STATIONS.pdf",
+                            "Enfant": [],
+                            "HasFileDescendant": false
+                          },
+                          {
+                            "UniqueId": "dfcd6ac7-3405-48f3-bfd3-5699b8a4afaa",
+                            "Nom": "EAU DE VILLE (Maj EnerLab 07-2016).pdf",
+                            "Enfant": [],
+                            "HasFileDescendant": false
+                          },
+                          {
+                            "UniqueId": "57bb8840-a283-46ae-8c13-7f0b893f71e7",
+                            "Nom": "EAU INCENDIE (Maj EnerLab 07-2016).pdf",
+                            "Enfant": [],
+                            "HasFileDescendant": false
+                          },
+                          {
+                            "UniqueId": "51033c95-2341-4edc-b997-d25925154eb9",
+                            "Nom": "RESEAU CHALEUR 105C (maj Enerlab 07-2016).pdf",
+                            "Enfant": [],
+                            "HasFileDescendant": false
+                          },
+                          {
+                            "UniqueId": "f3db1549-034f-46f1-9381-0ea3d03e235d",
+                            "Nom": "RESEAU EAU GLACEE (maj Enerlab 07-2016).pdf",
+                            "Enfant": [],
+                            "HasFileDescendant": false
+                          }
+                        ],
+                        "HasFileDescendant": true
+                      },
+                      {
+                        "UniqueId": "b4f05fa3-b2b5-4dd1-bad5-8335bb87e646",
+                        "Nom": "plans de zonage",
+                        "Enfant": [
+                          {
+                            "UniqueId": "31044bb3-c00b-4b7c-ae74-c24f49c5e1f6",
+                            "Nom": "Repérage services Bat D.pdf",
+                            "Enfant": [],
+                            "HasFileDescendant": false
+                          },
+                          {
+                            "UniqueId": "e347e7cf-8c05-4859-b70f-63af4c2ed8a3",
+                            "Nom": "Repérage Services CFXM.pdf",
+                            "Enfant": [],
+                            "HasFileDescendant": false
+                          },
+                          {
+                            "UniqueId": "363eac38-5ad9-4852-9201-45d27fa41564",
+                            "Nom": "Repérage Services Maternité (09-11-2017).pdf",
+                            "Enfant": [],
+                            "HasFileDescendant": false
+                          },
+                          {
+                            "UniqueId": "3096c1bd-96ef-4471-a708-5c5d7db92d36",
+                            "Nom": "Repérage Services NHP.pdf",
+                            "Enfant": [],
+                            "HasFileDescendant": false
+                          },
+                          {
+                            "UniqueId": "31d71763-4e43-4dc3-8a6a-3161c4777b26",
+                            "Nom": "Repérage Services Pole enfants.pdf",
+                            "Enfant": [],
+                            "HasFileDescendant": false
+                          },
+                          {
+                            "UniqueId": "434c0c28-cf7f-41e2-b1d9-7d36f57dfde8",
+                            "Nom": "Repérage Services PQR.pdf",
+                            "Enfant": [],
+                            "HasFileDescendant": false
+                          },
+                          {
+                            "UniqueId": "ccf41f53-46d5-4579-9a5f-790770442d6d",
+                            "Nom": "Repérage Services Pédiatrique (13-08-2020).pdf",
+                            "Enfant": [],
+                            "HasFileDescendant": false
+                          },
+                          {
+                            "UniqueId": "1250672e-7bf1-4176-99b2-4cda2da11947",
+                            "Nom": "Repérage services TRI-BTE-STE-ADM (14-04-2021).pdf",
+                            "Enfant": [],
+                            "HasFileDescendant": false
+                          },
+                          {
+                            "UniqueId": "52160cb6-868a-448e-8aae-fd5b664de6b1",
+                            "Nom": "Repérage services Tripode (14-04-2021).pdf",
+                            "Enfant": [],
+                            "HasFileDescendant": false
+                          },
+                          {
+                            "UniqueId": "bee518c5-3d72-4f49-8681-9a14d45490b4",
+                            "Nom": "Repérage Services UND.pdf",
+                            "Enfant": [],
+                            "HasFileDescendant": false
+                          }
+                        ],
+                        "HasFileDescendant": true
+                      },
+                      {
+                        "UniqueId": "cea84196-c2d7-4f69-bec9-766959c4ce56",
+                        "Nom": "Rapports",
+                        "Enfant": [
+                          {
+                            "UniqueId": "470a2d4f-031b-4f31-b34e-a7fda826d805",
+                            "Nom": "2016",
+                            "Enfant": [
+                              {
+                                "UniqueId": "00924ddc-b352-46bb-a20b-2dfa138412bb",
+                                "Nom": "10 - IDEX RAPPORT OCTOBRE 2016.pdf",
+                                "Enfant": [],
+                                "HasFileDescendant": false
+                              },
+                              {
+                                "UniqueId": "7c2b8359-b063-4889-a621-ed53ad1e6421",
+                                "Nom": "11 - IDEX RAPPORT NOVEMBRE 2016.pdf",
+                                "Enfant": [],
+                                "HasFileDescendant": false
+                              },
+                              {
+                                "UniqueId": "f4a8b5e5-5d67-4a18-92cd-092bfd048761",
+                                "Nom": "12- IDEX RAPPORT DECEMBRE 2016.pdf",
+                                "Enfant": [],
+                                "HasFileDescendant": false
+                              }
+                            ],
+                            "HasFileDescendant": true
+                          },
+                          {
+                            "UniqueId": "cba622e9-3712-4026-82ab-8f4be58e859a",
+                            "Nom": "2017",
+                            "Enfant": [
+                              {
+                                "UniqueId": "e735c78c-850c-499a-944a-c749834b6fd3",
+                                "Nom": "01 - IDEX RAPPORT JANVIER 2017.pdf",
+                                "Enfant": [],
+                                "HasFileDescendant": false
+                              },
+                              {
+                                "UniqueId": "b023b3ba-dec2-4ca4-bfab-bb5478f34abd",
+                                "Nom": "02 - Rapport exploitation - 2017-02.pdf",
+                                "Enfant": [],
+                                "HasFileDescendant": false
+                              },
+                              {
+                                "UniqueId": "b6932b2d-c6d5-4818-87f7-e1f701b9518e",
+                                "Nom": "03 - IDEX_CHU Rapport exploitation MARS 2017.pdf",
+                                "Enfant": [],
+                                "HasFileDescendant": false
+                              },
+                              {
+                                "UniqueId": "ae773c86-0cce-449a-9ee0-eb6aafd420eb",
+                                "Nom": "04 - IDEX_CHU RAPPORT AVRIL 2017.pdf",
+                                "Enfant": [],
+                                "HasFileDescendant": false
+                              },
+                              {
+                                "UniqueId": "afe98582-0e70-4f11-98f6-275f39b7ebc7",
+                                "Nom": "06 - Rapport exploitation - 2017-06.pdf",
+                                "Enfant": [],
+                                "HasFileDescendant": false
+                              },
+                              {
+                                "UniqueId": "e9d270d7-8802-408f-a9ea-7d358fa1e370",
+                                "Nom": "08 - Rapport exploitation - 2017-09.pdf",
+                                "Enfant": [],
+                                "HasFileDescendant": false
+                              },
+                              {
+                                "UniqueId": "6445c49c-3387-4042-b267-671bd862b9c3",
+                                "Nom": "09 - IDEX Rapport exploitation - 2017-10.pdf",
+                                "Enfant": [],
+                                "HasFileDescendant": false
+                              },
+                              {
+                                "UniqueId": "3165e8c5-1e23-45d8-8575-77cf99c114d2",
+                                "Nom": "10 - IDEX Rapport exploitation - 2017-11.pdf",
+                                "Enfant": [],
+                                "HasFileDescendant": false
+                              },
+                              {
+                                "UniqueId": "78cd71ef-7e45-42b4-a1d5-fc66b18fabd0",
+                                "Nom": "11 - DEX Rapport exploitation - 2017-121.pdf",
+                                "Enfant": [],
+                                "HasFileDescendant": false
+                              },
+                              {
+                                "UniqueId": "aa658575-ac56-475d-9b3f-7793881a9e5e",
+                                "Nom": "12 - Rapport exploitation - 2017-12.pdf",
+                                "Enfant": [],
+                                "HasFileDescendant": false
+                              }
+                            ],
+                            "HasFileDescendant": true
+                          },
+                          {
+                            "UniqueId": "a7baf97a-5d4d-4e1f-b500-a98ddbd141ac",
+                            "Nom": "2018",
+                            "Enfant": [
+                              {
+                                "UniqueId": "4b5f0a9d-35c5-439d-8557-29cc2288ad83",
+                                "Nom": "01 - Rapport exploitation - 2018-01.pdf",
+                                "Enfant": [],
+                                "HasFileDescendant": false
+                              },
+                              {
+                                "UniqueId": "00d257e7-3fc2-4bf0-8083-bfd42dd5f642",
+                                "Nom": "02 - Rapport exploitation - 2018-02.pdf",
+                                "Enfant": [],
+                                "HasFileDescendant": false
+                              },
+                              {
+                                "UniqueId": "89195c3b-5bab-4e98-acfe-2e8da7e3cfbf",
+                                "Nom": "03 - Rapport exploitation - 2018-03.pdf",
+                                "Enfant": [],
+                                "HasFileDescendant": false
+                              },
+                              {
+                                "UniqueId": "ebdfda3b-30d7-44a5-ab0a-22375dee1eb1",
+                                "Nom": "04 - IDEX RAPPORT AVRIL 2018.pdf",
+                                "Enfant": [],
+                                "HasFileDescendant": false
+                              },
+                              {
+                                "UniqueId": "4e2b3417-50fc-44be-b263-37450b5c18dd",
+                                "Nom": "06 - Rapport exploitation - 2018-06.pdf",
+                                "Enfant": [],
+                                "HasFileDescendant": false
+                              },
+                              {
+                                "UniqueId": "9bcab609-92f8-458c-9751-f2c672ca84de",
+                                "Nom": "11 - Rapport exploitation - 2018-10_V4.pdf",
+                                "Enfant": [],
+                                "HasFileDescendant": false
+                              },
+                              {
+                                "UniqueId": "356ce98e-2938-44d5-9c8a-ec8ae2a73d88",
+                                "Nom": "12 - Rapport exploitation - 2018-12_V1.pdf",
+                                "Enfant": [],
+                                "HasFileDescendant": false
+                              }
+                            ],
+                            "HasFileDescendant": true
+                          },
+                          {
+                            "UniqueId": "a4607e8c-c5df-4c2b-804d-4dc89c09c5c6",
+                            "Nom": "2019",
+                            "Enfant": [
+                              {
+                                "UniqueId": "f09a06c1-7b44-4ffb-b040-86b385140ad6",
+                                "Nom": "01 - Rapport exploitation - 2019-01_V1.pdf",
+                                "Enfant": [],
+                                "HasFileDescendant": false
+                              },
+                              {
+                                "UniqueId": "3322f3d2-d62a-4d19-977f-d6e404057545",
+                                "Nom": "02 - Rapport exploitation. - 2019-02_V2.pdf",
+                                "Enfant": [],
+                                "HasFileDescendant": false
+                              },
+                              {
+                                "UniqueId": "78387d08-3f39-4d77-89f6-756a0cefbacf",
+                                "Nom": "03 - Rapport exploitation - 2019-03 et 04_V2.pdf",
+                                "Enfant": [],
+                                "HasFileDescendant": false
+                              },
+                              {
+                                "UniqueId": "1d387311-8bc5-4721-9665-2a91058b2c8e",
+                                "Nom": "09 - Rapport exploitation - 2019-09_V1.pdf",
+                                "Enfant": [],
+                                "HasFileDescendant": false
+                              },
+                              {
+                                "UniqueId": "37040061-e72a-4880-94d6-b71ab1200dce",
+                                "Nom": "12 - RAPPORT - CHU - DECEMBRE 2019 V2.PDF",
+                                "Enfant": [],
+                                "HasFileDescendant": false
+                              }
+                            ],
+                            "HasFileDescendant": true
+                          },
+                          {
+                            "UniqueId": "4f43cb56-610c-4250-a771-c388fff581a1",
+                            "Nom": "2020",
+                            "Enfant": [
+                              {
+                                "UniqueId": "716b4b17-6737-47bb-affb-ba0eb647b6d9",
+                                "Nom": "01 A 05 - RAPPORT - CHU - JANVIER A MAI 2020.PDF",
+                                "Enfant": [],
+                                "HasFileDescendant": false
+                              },
+                              {
+                                "UniqueId": "1e570db8-c580-4ecf-adcb-949e35d96e18",
+                                "Nom": "06 A 08 - Rapport exploitation - CHU -  juin à août 2020 - V2.pdf",
+                                "Enfant": [],
+                                "HasFileDescendant": false
+                              },
+                              {
+                                "UniqueId": "34f724df-fd92-461f-b34f-570035a51dc7",
+                                "Nom": "09 - RAPPORT 07-09 2020 - POINT 5.PDF",
+                                "Enfant": [],
+                                "HasFileDescendant": false
+                              },
+                              {
+                                "UniqueId": "c5791f7a-7518-4261-b327-6d1b8b2f3b37",
+                                "Nom": "10.1 - RME CHU PELLEGRIN OCTOBRE 2020 - N°1.PDF",
+                                "Enfant": [],
+                                "HasFileDescendant": false
+                              },
+                              {
+                                "UniqueId": "2985027e-50a0-4bbe-86e3-f3243729238c",
+                                "Nom": "10.2 - RME CHU PELLEGRIN OCTOBRE 2020 - N°2.PDF",
+                                "Enfant": [],
+                                "HasFileDescendant": false
+                              },
+                              {
+                                "UniqueId": "8a91b115-ae2c-4a59-bc45-f1befce7acee",
+                                "Nom": "11 - Rapport exploitation - CHU -  Novembre 2020-PDF.PDF",
+                                "Enfant": [],
+                                "HasFileDescendant": false
+                              },
+                              {
+                                "UniqueId": "0d2aa4ef-61b0-428c-b11c-9c9d0d9765cd",
+                                "Nom": "12 - Rapport exploitation - CHU -  Decembre 2020-pdf.PDF",
+                                "Enfant": [],
+                                "HasFileDescendant": false
+                              }
+                            ],
+                            "HasFileDescendant": true
+                          },
+                          {
+                            "UniqueId": "8f2cce26-41ea-473a-acc8-7fbfb69d4037",
+                            "Nom": "2021",
+                            "Enfant": [
+                              {
+                                "UniqueId": "3a499beb-0a1c-415b-af4a-1618ca4ef677",
+                                "Nom": "01 - Rapport exploitation - CHU -  JANVIER 2021.PDF",
+                                "Enfant": [],
+                                "HasFileDescendant": false
+                              },
+                              {
+                                "UniqueId": "eb37a972-0d07-44d8-a481-6af6d45e81fe",
+                                "Nom": "02 - Rapport exploitation - CHU - FEVRIER  2021 - V 03.PDF",
+                                "Enfant": [],
+                                "HasFileDescendant": false
+                              },
+                              {
+                                "UniqueId": "ff9f8782-6fc3-40fe-beb2-0f24c0945573",
+                                "Nom": "03 - Rapport exploitation - CHU - MARS 2021 - V 01.PDF",
+                                "Enfant": [],
+                                "HasFileDescendant": false
+                              },
+                              {
+                                "UniqueId": "8278f526-f34c-4a3d-9bf6-0e59924fcbd0",
+                                "Nom": "04 - Rapport exploitation - CHU - AVRIL 2021 - V 01.PDF",
+                                "Enfant": [],
+                                "HasFileDescendant": false
+                              },
+                              {
+                                "UniqueId": "756383fe-b675-4893-93d8-318aa94a4e21",
+                                "Nom": "05.1 - Rapport exploitation - CHU - MAI 2021 - PAGE 01.PDF",
+                                "Enfant": [],
+                                "HasFileDescendant": false
+                              },
+                              {
+                                "UniqueId": "449d138b-e564-4c28-b86f-84e58977219f",
+                                "Nom": "05.2 - Rapport exploitation - CHU - MAI 2021 - PAGE 02.PDF",
+                                "Enfant": [],
+                                "HasFileDescendant": false
+                              },
+                              {
+                                "UniqueId": "7df7a43f-52c0-4fa8-b592-9f0bb86c7e08",
+                                "Nom": "06.1 - Rapport exploitation - CHU - JUIN 2021 - V 01 - PAGE 01.PDF",
+                                "Enfant": [],
+                                "HasFileDescendant": false
+                              },
+                              {
+                                "UniqueId": "19563fb4-9419-4c38-bd7e-6e4e60a2731f",
+                                "Nom": "06.2 - Rapport exploitation - CHU - JUIN 2021 - V 01 - PAGE 02.PDF",
+                                "Enfant": [],
+                                "HasFileDescendant": false
+                              },
+                              {
+                                "UniqueId": "6786acc4-09bd-4288-a90a-042a05d6b233",
+                                "Nom": "07.1 08.1 - CHU PELLEGRIN - RME - 07.08 - CH 01 - 08.PDF",
+                                "Enfant": [],
+                                "HasFileDescendant": false
+                              },
+                              {
+                                "UniqueId": "122ab91b-0f4f-444f-b363-f9c76b99d026",
+                                "Nom": "07.2 08.2 CHU PELLEGRIN - RME - 07.08 - CH 09 - 11.PDF",
+                                "Enfant": [],
+                                "HasFileDescendant": false
+                              },
+                              {
+                                "UniqueId": "ec58c6c9-c0d3-4ebe-93e3-006c6c4d005e",
+                                "Nom": "09 - RAPPORT SEPTEMBRE 2021 CHU.pdf",
+                                "Enfant": [],
+                                "HasFileDescendant": false
+                              },
+                              {
+                                "UniqueId": "b507c7f9-5630-4790-bbc4-3dbc270e9ba3",
+                                "Nom": "10 - RAPPORT CHU PELLEGRIN - OCTOBRE 10 - 2021.PDF",
+                                "Enfant": [],
+                                "HasFileDescendant": false
+                              },
+                              {
+                                "UniqueId": "d172bb12-f69d-4c54-8358-a7ef4d778aab",
+                                "Nom": "11 - RAPPORT MENSUEL NOVEMBRE 2021.PDF",
+                                "Enfant": [],
+                                "HasFileDescendant": false
+                              },
+                              {
+                                "UniqueId": "9be6b8cf-dfd8-45da-b11f-1a03a63fb5be",
+                                "Nom": "12 - RAPPORT EXPLOITATION DECEMBRE 2021.PDF",
+                                "Enfant": [],
+                                "HasFileDescendant": false
+                              },
+                              {
+                                "UniqueId": "b2fe1b63-3d3d-4fd6-8774-4752f7e24f6f",
+                                "Nom": "RAPPORT ANNUEL EXPLOITATION CH 01 A 09.PDF",
+                                "Enfant": [],
+                                "HasFileDescendant": false
+                              },
+                              {
+                                "UniqueId": "fe4c488a-4d17-4d31-8250-3ebc001f0a54",
+                                "Nom": "RAPPORT ANNUEL EXPLOITATION CH 10 A 18.PDF",
+                                "Enfant": [],
+                                "HasFileDescendant": false
+                              }
+                            ],
+                            "HasFileDescendant": true
+                          },
+                          {
+                            "UniqueId": "56d88ddd-2224-4e86-97d6-1c9f46706667",
+                            "Nom": "2022",
+                            "Enfant": [
+                              {
+                                "UniqueId": "9cf52dc9-4398-4cc5-a79e-a80e17e3dbdc",
+                                "Nom": "01.1 - RAPPORT MENSUEL JANVIER 2022 - CH 01 A CH 09.PDF",
+                                "Enfant": [],
+                                "HasFileDescendant": false
+                              },
+                              {
+                                "UniqueId": "57268244-5920-4f94-bde2-7b02196c11db",
+                                "Nom": "01.2 - RAPPORT MENSUEL JANVIER 2022 - CH 10 A CH 16.PDF",
+                                "Enfant": [],
+                                "HasFileDescendant": false
+                              },
+                              {
+                                "UniqueId": "67598085-7f50-4208-addc-189764a48f1a",
+                                "Nom": "02 03 - CHU-RAPPORT FEVRIER MARS 2022.PDF",
+                                "Enfant": [],
+                                "HasFileDescendant": false
+                              },
+                              {
+                                "UniqueId": "8d957d74-d3cc-40df-9992-ee7d236c4a99",
+                                "Nom": "04 - Rapport CHU - Avril 2022.PDF",
+                                "Enfant": [],
+                                "HasFileDescendant": false
+                              },
+                              {
+                                "UniqueId": "848f03f1-7da5-423e-9cfd-5b8ce3ee38bb",
+                                "Nom": "05 - RME - MAI 2022.pdf",
+                                "Enfant": [],
+                                "HasFileDescendant": false
+                              },
+                              {
+                                "UniqueId": "6a8c527f-ee6a-4daf-8038-a961a3f0194e",
+                                "Nom": "06 07 08 - RAPPORT EXPLOITATION IDEX - 06 07 08 - 2022.PDF",
+                                "Enfant": [],
+                                "HasFileDescendant": false
+                              }
+                            ],
+                            "HasFileDescendant": true
+                          }
+                        ],
+                        "HasFileDescendant": true
+                      }
+                    ],
+                    "HasFileDescendant": true
+                  }
+                ],
+                "HasFileDescendant": true
+              },
+              {
+                "UniqueId": "994c57ec-6361-432e-961e-9080a198d6d0",
+                "Nom": "CCTP_LOT 03.pdf",
+                "Enfant": [],
+                "HasFileDescendant": false
+              },
+              {
+                "UniqueId": "4d0c60b2-4fc4-417c-8f86-ec5befea2ffe",
+                "Nom": "EPF_LOT 03.xlsx",
+                "Enfant": [],
+                "HasFileDescendant": false
+              }
+            ],
+            "HasFileDescendant": true
+          }
+        ],
+        "HasFileDescendant": true
+      }
+    ]
+}

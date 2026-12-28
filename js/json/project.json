@@ -1,0 +1,70 @@
+{
+    "items":[
+        {
+            "key": "WebMail",
+            "value": "https://outlook.office365.com/owa/explore.fr/",
+            "icon": "fas fa-envelope-square",
+            "clipboard":""
+        },
+        {
+            "key": "JIRA",
+            "value": "https://intescia.atlassian.net/jira/projects",
+            "icon":"far fa-code",
+            "clipboard":""
+        },
+        {
+            "key": "AllDB",
+            "value": "https://explore.alldb.fr/InfoProd/page_connexion.php",
+            "icon":"far fa-database",
+            "clipboard":""
+        },
+        {
+            "key": "vSphere 1",
+            "value": "https://vcenter-dc.explore.adm/websso/SAML2/SSO/vsphere.local?SAMLRequest=zVRdb5swFH3fr0B%2BB4OhSWuVVFmzapW6NSvZNO1lcsxtYwls5msg%2FfczJNmiqmv7uFf73OPzceH8YltXQQcWldE5SaKYBKClKZV%2ByMnX1VV4Si5m785R1FXD563b6Dv41QK6YI4I1vmxS6OxrcEWYDsl4VqXsM2JJ1p4mNLCjdQb5xrklHYStAMbljKCbVMZC5Eoa9rDGtHQYv7phtGiuKUdNhvwl5WRoiLBlbESxvdzci8qBBJcL3LyMy0nScKmGTtNT1g2mWRnci3X0ziZpmfpJDn1MFwKRNXB30HE1stEJ7TLCYvZSRhPwjhbxVPOUs7iaJqkP0iwtMYZaar3Su%2FyaK3mRqBCrkUNyJ3kg2DOopivdyDkH1erZbi8LVYjQadKsJ89OifPO%2BdZlpLg26EBNjTgO9HIx8xffrTZKySzfUOjNft2AnEokcxeKahVdOA7FFWDE6Vw4pweP7yTwRo%2BOL5eLE2l5GMwryrTX1oQzqfgbAtjnbVwL2sbTlQZ3o9Q3gwJofPaSFAsB%2F4vrajUvQL76nL9Q%2Ftx0OytSdO9R%2B7XvlRDdHhM8%2Ba4n7LsSTo%2FsvMz2Kl74S1IU1OUG6gFUuGcDUdiyuKE0TijH7Y%2BlWF78GBoi%2BoPR9%2F3UZ9Gxj74gTih3z%2FdFCNXqMYvQPo2PJ67x2bY0UHxHWjoxbqClT97xvB%2FJHUBFTwcS6VPy5kdNvT45zX7DQ%3D%3D&SigAlg=http%3A%2F%2Fwww.w3.org%2F2001%2F04%2Fxmldsig-more%23rsa-sha256&Signature=rWLaS4LtFnn2JNlRzxdCzkPhr1uHEPe24cjRor20CfDpKcuBrdNh9PxEvlzy01MhXj%2FjLVCYqAMaN7VV4qEw58Vm7LJsRQb%2FQDRKDYFy3NllU%2F9XM2nPO2ZMUoRJbWCLN%2F8ZCR4BknxPBjZdx3oG2Ni%2B6kLnz3%2FaEL7TseUl4B9Hr2VuA3UgeTc43Kl45cSZTWyr6gCS%2BwCK1%2FHGj1LhiEai0PPqoRakaCuWd9dlggVkAuLZj1mfkm7d%2By8%2BGRqk5eVlGhamtPdT419sOpEXVQD4B0rEqFLCvPr8lf009k3IPhd1UsBv7GzMQzldAWXq0N0ZGH3%2Bel%2BdQuaMDSeavg%3D%3D",
+            "icon":"far fa-database",
+            "clipboard":""
+        },
+        {
+            "key": "vSphere 2",
+            "value": "https://vcenter-r630-dc.explore.adm/ui/app/folder;nav=v/urn:vmomi:Folder:group-v1120:3727ea8e-f6e2-44c4-a288-977fddda2326/summary",
+            "icon":"far fa-database",
+            "clipboard":""
+        },
+        {
+            "key": "Astreinte",
+            "value": "https://intescia.sharepoint.com/:x:/s/explore-developers-team-proveil/Ec9TQmLdwrpDluyxm1rORY0Bw6k9O5vGiM9XEmsqHnFvNg?e=BhIgjZ",
+            "icon":"far fa-database",
+            "clipboard":""
+        },
+        {
+            "key": "Hubspot",
+            "value": "https://app.hubspot.com/contacts/8646969/objects/0-1/views/all/list",
+            "icon":"far fa-envelope",
+            "clipboard":""
+        },
+        {
+            "key": "Brevo",
+            "value": "https://app.brevo.com/",
+            "icon":"far fa-envelope",
+            "clipboard":""
+        },        
+        {
+            "key": "Intescia - Portail idées",
+            "value": "https://intescia.ideas.aha.io/ideas/",
+            "icon":"far fa-lightbulb-on",
+            "clipboard":""
+        },
+        {
+            "key": "Intescia - Wiki",
+            "value": "https://wiki.services.private.mesao.com/fr/insight/development",
+            "icon":"far fa-lightbulb-on",
+            "clipboard":""
+        },
+        {
+            "key": "Aha",
+            "value": "https://intescia.ideas.aha.io/",
+            "icon":"far fa-lightbulb-on",
+            "clipboard":""
+        }
+    ]    
+}

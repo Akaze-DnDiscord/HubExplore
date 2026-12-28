@@ -1,0 +1,44 @@
+body{
+    font-family: var(--font-family-1);
+    font-size: var(--font-size-normal);
+}
+.donneur-datas {
+    vertical-align: top;
+}
+
+.donneur-type-etablissement{
+    background-color: var(--color-secondary-light-green-3);
+    color:var(--color-primary-light-blue-1);
+    font-size: var(--font-size-small);
+    font-style: italic;
+    border-radius: 5px;    
+    padding: 2px 8px;
+    line-height: 20px;
+    width: fit-content;
+
+}
+
+a.donneur-rs{
+    color:var(--color-primary-light-blue-1);
+    font-size: var(--font-size-normal);
+    font-weight: var(--generic-font-weight-heavy);
+    text-transform: uppercase;
+
+}
+a.donneur-rs:hover{
+    text-decoration: none;
+    cursor: pointer;
+}
+
+i.donneur-picto{
+    cursor: pointer;
+}
+
+.donneur-verspieren, .donneur-lcl {
+    color: var(--color-error-red-1);
+    font-weight: var(--generic-font-weight-heavy);
+}
+
+.donneur-desservie-gaz{
+    color:var(--color-error-red-3); 
+}

@@ -1,0 +1,118 @@
+{
+    "items":[
+        {
+            "key": "Github - Branch Central",
+            "value": "https://github.com/intescia-group/explore.espaceclient",
+            "icon":"fab fa-git-square",
+            "clipboard":""
+        },
+        {
+            "key": "Github - Fork perso",
+            "value": "https://github.com/Akaze44/explore.espaceclient",
+            "icon":"fab fa-git-square",
+            "clipboard":""
+        },
+        {
+            "key": "TFS",
+            "value": "http://server-tfs/DefaultCollection/ExtranetV2/%C3%89quipe%20ExtranetV2",
+            "icon":"fab fa-windows",
+            "clipboard":""
+        },
+        {
+            "key": "DevExpress",
+            "value": "https://docs.devexpress.com/AspNet/7873/aspnet-webforms-controls",
+            "icon":"fab fa-dev",
+            "clipboard":""
+        },
+        {
+            "key": "RayGun",
+            "value": "https://app.raygun.com/crashreporting/1gvsnxw?#active",
+            "icon":"fas fa-rocket",
+            "clipboard":""
+        },
+        {
+            "key": "Font-Awesome",
+            "value": "https://fontawesome.com/v5.15/icons?d=gallery&p=2&m=free",
+            "icon":"fab fa-font-awesome",
+            "clipboard":""
+        },        
+        {
+            "key": "SocieteInfo - Documentation API",
+            "value": "https://societeinfo.com/api-doc/#get-contacts-by-company",
+            "icon":"fas fa-building",
+            "clipboard":""
+        },
+        {
+            "key": "iFrame",
+            "value": "http://alex/HubExplore/Dev/iFrame/DevIframe.html",
+            "icon":"fab fa-dev",
+            "clipboard":""
+        },
+        {
+            "key": "ListeCodeNaf",
+            "value": "http://Alex/HubExplore/Dev/NAF/ListeCodeNaf.html",
+            "icon":"fab fa-dev",
+            "clipboard":""
+        },
+        {
+            "key": "TokenLoc",
+            "value": "http://Alex/HubExplore/Dev/TokenLoc/TokenLoc.html",
+            "icon":"fab fa-dev",
+            "clipboard":""
+        },
+        {
+            "key": "TypeActif",
+            "value": "http://Alex/HubExplore/Dev/TypeActif/TypeActif.html",
+            "icon":"fab fa-dev",
+            "clipboard":""
+        },
+        {
+            "key": "SyntheseDCE",
+            "value": "http://Alex/HubExplore/Dev/SyntheseDCE/SyntheseDCE.html",
+            "icon":"fab fa-dev",
+            "clipboard":""
+        },
+        {
+            "key": "ExportSyntheseDCE",
+            "value": "http://Alex/HubExplore/Dev/ExportSyntheseDCE/ExportSyntheseDCE.html",
+            "icon":"fab fa-dev",
+            "clipboard":""
+        },
+        {
+            "key": "ControleExplore",
+            "value": "http://Alex/HubExplore/Dev/ControleExplore/index.html",
+            "icon":"fab fa-dev",
+            "clipboard":""
+        },
+        {
+            "key": "Divers",
+            "value": "http://Alex/HubExplore/Dev/Divers/Divers.html",
+            "icon":"fab fa-dev",
+            "clipboard":""
+        },
+        {
+            "key": "BriqueAlerte",
+            "value": "http://Alex/HubExplore/Dev/BriqueAlerte/BriqueAlerte.html",
+            "icon":"fab fa-dev",
+            "clipboard":""
+        },
+        {
+            "key": "GcConsult",
+            "value": "http://Alex/HubExplore/Dev/GcConsult/GcConsult.html",
+            "icon":"fab fa-dev",
+            "clipboard":""
+        },
+        {
+            "key": "ChatDCE",
+            "value": "http://Alex/HubExplore/Dev/ChatExploreDCE/ChatExploreDCE.html",
+            "icon":"fab fa-dev",
+            "clipboard":""
+        },
+        {
+            "key": "Dalkia",
+            "value": "http://Alex/HubExplore/Dev/Dalkia/Dalkia.html",
+            "icon":"fab fa-dev",
+            "clipboard":""
+        }
+    ]
+}

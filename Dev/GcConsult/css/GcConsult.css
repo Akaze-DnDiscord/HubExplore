@@ -1,0 +1,44 @@
+body {
+    font-family: var(--font-family-1);
+    overflow: auto;
+}
+
+.popup-consulted{
+    position: absolute;
+    bottom: 1vh;
+}
+
+.table-popup-consulted{
+    border-left: 2px solid var(--color-secondary-light-green-1);
+    background-color: var(--color-secondary-light-green-1-2);
+    max-width: 230px;
+    border-collapse: collapse;
+}
+
+.table-top-popup-consulted, .table-bottom-popup-consulted{
+    text-align: right;
+    padding-right: 8px;
+}
+
+.table-popup-consulted-picto{
+    padding-left: 8px;
+    padding-right: 8px;
+    vertical-align: top;
+}
+
+.table-top-popup-consulted .fa-xmark:hover{
+    cursor: pointer;
+}
+
+.table-popup-consulted-text{
+    padding-right: 16px;
+}
+
+.display-consulted{
+    transition: 0.500s;
+    left: 10px;
+}
+.hide-consulted{
+    transition: 0.500s;
+    left: -400px;
+}

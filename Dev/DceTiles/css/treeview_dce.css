@@ -1,0 +1,259 @@
+/*#region GLOBAL*/
+/* CHROME */
+*::-webkit-scrollbar {
+    width: 10px;
+    background-color: #FFFFFF;
+}
+
+*::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+*::-webkit-scrollbar-thumb {
+    background-color: #C1C1C1;
+    border-radius: 5px;
+    border: 3px solid #FFFFFF;
+}  
+/*#endregion GLOBAL*/
+
+/*#region Container DCE */
+div.TreeDce {
+  width: 100%;
+  height: 800px;
+  overflow-x: hidden;
+  border: solid 1px black;
+  border-radius: 3px;
+
+  font-family: 'Segoe UI';
+  font-size: 13px;
+}
+
+details summary { 
+  cursor: pointer;
+}
+
+ul.ListDce, ul.nested {
+  list-style-type:none;
+  padding-left: 0;
+}
+
+div.boxTitle, div.boxNode, div.boxLeaf {
+  line-height: 40px;  
+}
+
+div.boxTitle {
+  background-color: #BFDEF2;
+  border: solid 1px #FFFFFF;
+  margin-left: -1px;
+  margin-right: -1px;
+}
+
+div.boxNode .boxChkLibCaret{
+  background-color: #EBEBEB;
+  border: solid 1px #FFFFFF;
+  margin-left: -1px;
+  margin-right: -1px;
+}
+div.boxNode .boxChkLibNoCaret{
+  border: solid 1px #FFFFFF;
+  margin-left: -1px;
+  margin-right: -1px;
+}
+
+div.boxLeaf {
+  background-color: #FFFFFF;
+  border: solid 1px #FFFFFF;
+  margin-left: -1px;
+  margin-right: -1px;
+}
+
+div.boxChkLibCaret, div.boxChkLibNoCaret {
+  display: flex;
+  flex-flow: row;
+}
+
+div.libDceCaret {
+  cursor: pointer;
+  width: 100%;
+}
+
+/*#endregion*/
+
+/*#region INDENTATION LISTE*/
+span.indentListNode, span.indentListLeaf {
+    padding-left: 25px;    
+}
+
+span.indentListNode {
+  background-color: #EBEBEB;
+  /*border-top: solid 1px #EBEBEB;
+  border-bottom: solid 1px #EBEBEB;*/
+}
+
+span.indentListLeaf {
+  background-color: #FFFFFF;
+  /*border-top: solid 1px #FFFFFF;
+  border-bottom: solid 1px #FFFFFF;*/
+}
+
+/*#endregion INDENTATION LISTE*/
+
+/*#region LISTE COLLAPSE*/
+.caret, .libCaret {
+  cursor: pointer;
+  -webkit-user-select: none; /* Safari 3.1+ */
+  -moz-user-select: none; /* Firefox 2+ */
+  -ms-user-select: none; /* IE 10+ */
+  user-select: none;
+  vertical-align: top;
+  
+}
+
+.caret {
+  font-size: 14px;
+  margin-left: auto;
+  padding-right: 5px;
+}
+
+.caretInvisible {
+  font-size: 14px;
+  visibility: hidden;
+}
+
+  .caret::before, .caretInvisible::before {
+      font-family: "Font Awesome 5 Free";
+      content: "\f054";
+      color: #283E61;
+      display: inline-block;
+      font-weight:900
+  }
+
+.caret-down::before {
+  -ms-transform: rotate(90deg); /* IE 9 */
+  -webkit-transform: rotate(90deg); /* Safari */
+  transform: rotate(90deg);
+}
+
+.nested {
+  display: none;
+}
+
+.active {
+  display: block;
+}
+/*#endregion LISTE COLLAPSE*/
+
+/*#region Style texte - Titre, noeuds, feuilles */
+
+/*Checkbox*/
+input.dceCheckTitre, input.dceCheckBox {
+  width: 18px;
+  height: 18px;
+  vertical-align: middle;
+  margin-top: -1px;
+  margin-left: 8px;
+}
+
+div.chkDce {
+    display: table-cell;
+    vertical-align: middle;
+    padding-left: 8px;
+}
+/*#region Surcharge du style des checkbox*/
+input.dceCheckBox[type=checkbox], input.dceCheckTitre[type=checkbox] {
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  -ms-appearance: none;
+}
+
+input[type=checkbox] {
+  position: relative;
+  cursor: pointer;
+}
+
+input[type=checkbox]:before {
+  content: "";
+  display: block;
+  width: 16px;
+  height: 16px; 
+  border: 1px solid #283E61;
+  border-radius: 4px;
+  background-color: #FFFFFF;
+}
+
+input[type=checkbox]:checked:before {
+  background-color: #0089D1;
+  border: 1px solid #0089D1;
+}
+
+
+  input[type=checkbox]:checked:after {
+      content: "";
+      display: block;
+      width: 5px;
+      height: 12px;
+      border: solid #FFFFFF;      
+      border-width: 0 2px 2px 0;
+      -webkit-transform: rotate(45deg);
+      -ms-transform: rotate(45deg);
+      transform: rotate(45deg);
+      position: absolute;
+      top: 0px;
+      left: 6px;
+  }
+
+  input[type="checkbox"]:indeterminate::before {    
+    content: "";
+    color: #2b6daf;
+    background-color: #0089D1; 
+    border: 1px solid #0089D1;
+  }
+
+  input[type="checkbox"]:indeterminate::after {    
+    content: "";
+      display: block;
+      width: 6px;
+      height: 12px;
+      border: solid #FFFFFF;      
+      border-width: 0 2px 0px 0;
+      -webkit-transform: rotate(90deg);
+      -ms-transform: rotate(90deg);
+      transform: rotate(90deg);
+      position: absolute;
+      top: 0px;
+      left: 5px;
+  }
+/*#endregion*/
+
+/*Titre - Noeuds*/
+div.boxTitle div.boxChkLibCaret div.libDce, div.boxNode div.boxChkLibCaret div.libDceCaret {
+  color: #283E61;
+  letter-spacing: 0.03em;
+  font-weight: 700;
+  font-size: 13px;
+  padding-left: 5px;  
+  font-family: 'Segoe UI';
+  font-style: normal;
+}
+
+
+div.boxLeaf div.boxChkLibNoCaret div.libDce {
+  color: #283E61;
+  letter-spacing: 0.03em;
+  font-size: 13px;
+  padding-left: 5px;  
+  font-family: 'Segoe UI';
+  font-style: normal;
+}
+
+/*#endregion*/
+
+
+
+
+
+
+
+
+
+

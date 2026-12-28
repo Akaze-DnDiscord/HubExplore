@@ -1,0 +1,71 @@
+{
+    "items":[
+        {
+            "key": "Explore",
+            "value": "https://www.explore.fr/",
+            "icon":"icomoon icon-Explorev2",
+            "clipboard":""
+        },
+        {
+            "key": "Explore - CSE",
+            "value": "https://www.cse-explore.fr/fr/",
+            "icon":"icomoon icon-Explorev2",
+            "clipboard":""
+        },
+        {
+            "key": "Explore - Blog",
+            "value": "https://www.blog.explore.fr/",
+            "icon":"icomoon icon-Explorev2",
+            "clipboard":""
+        },
+        {
+            "key": "Explore - Inside",
+            "value": "http://www.explore-inside.fr/",
+            "icon":"icomoon icon-Explorev2",
+            "clipboard":""
+        },
+        {
+            "key": "Karta",
+            "value": "https://karta.fr/",
+            "icon":"fas fa-map-marked-alt",
+            "clipboard":""
+        },
+        {
+            "key": "ICPE",
+            "value": "https://icpe-france.com/",
+            "icon":"fas fa-hard-hat",
+            "clipboard":""
+        },
+        {
+            "key": "ADP",
+            "value": "https://mon.adp.com/",
+            "icon":"fab fa-korvue",
+            "clipboard":""
+        },
+        {
+            "key": "Melchior",
+            "value": "https://compte.melchior.pro/",
+            "icon":"fab fa-maxcdn",
+            "clipboard":""
+        },
+        {
+            "key": "Swile",
+            "value": "https://team.swile.co/",
+            "icon":"fab fa-stripe-s",
+            "clipboard":""
+        },
+        {
+            "key": "Offishall",
+            "value": "https://app.offishall.io/planning",
+            "icon":"fas fa-building",
+            "clipboard":""           
+        },
+        {
+            "key":"DigiPoste",
+            "value":"https://secure.digiposte.fr/safe/home",
+            "icon":"fas fa-file-alt",
+            "clipboard":""
+        }
+    ]
+    
+}

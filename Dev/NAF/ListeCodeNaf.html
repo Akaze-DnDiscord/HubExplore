@@ -1,0 +1,35 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN">
+<html>
+    <head>
+        <title>Hub Explore</title>
+        <link rel="icon" href="../../img/favicon/favicon.ico">
+        <link rel="stylesheet" href="fontawesome/css/all.css">
+        <link rel="stylesheet" href="css/ListeCodeNaf.css" />
+        <script type="text/javascript" src="js/ListeCodeNaf.js"></script>
+        <script type="text/javascript" src="js/jquery-3.6.0.js"></script>
+        
+        <script type="text/javascript">
+            $( document ).ready( pageReady );
+        </script>
+
+    </head>
+    <body>              
+        <div id="main" class="main">
+            <div class="componentNaf">
+                <div class="componentNafHeader">
+                    <div class="checkAll">
+                        <input type="checkbox" id="checkAll" class="tbCheckAll" /><label id="labelCheckAll" class="labelCheckAll" for="checkAll">Tous/Aucun</label>
+                    </div>
+                    <div class="filtre">
+                        <input type="text" id="filtre" placeholder="Filtre la liste par mot-cl&eacute;" class="tbFiltre" />
+                    </div>
+                </div>
+                <div class="ListeNaf">
+                    <ul id="ListeCodeNaf">
+
+                    </ul>
+                </div>
+            </div>
+       </div>
+    </body>
+</html>

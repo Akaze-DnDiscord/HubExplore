@@ -1,0 +1,126 @@
+body{
+    background-image: linear-gradient(45deg, #000000 35.71%, #AAAAAA 35.71%, #AAAAAA 50%, #000000 50%, #000000 85.71%, #AAAAAA 85.71%, #AAAAAA 100%);
+    background-size: 28.00px 28.00px;
+}
+.main{    
+    max-width: 800px;
+    min-height: 925px;
+    margin: -4px auto;
+    text-align: center;
+    background-color: #000000;
+    border: 2px solid #AAAAAA;
+    border-radius: 12px;
+    overflow:hidden;
+}
+.imgTitre{
+    margin: 15px 0px;
+}
+.mainCenter{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+h1{
+    text-align: center;
+    color: #000;
+    font-family:Arial, Helvetica, sans-serif;
+    text-shadow: 0 0 0.2em yellow;
+    font-size: 48px;
+}
+
+.tile {    
+    width: 150px;
+    height: 150px;
+    border-radius: 12px;
+    margin: 20px 20px;
+      
+}
+.tileColor {
+    background-color: rgba(230,230,230,1);
+    border: 1px solid #CCCCCC;
+    color:#0089D0;  
+}
+
+.tileColor:hover{
+    background-color: #0089D1;
+    border: 1px solid #0063CE;
+    color: #fff;
+}
+
+.tileConstruct {
+    background-color: #FFD800;
+    border: 1px solid #CCCCCC;
+    color:#333333;  
+}
+
+.tileConstruct:hover {
+    background-color: #333333;
+    border: 1px solid #CCCCCC;
+    color:#FFD800;  
+}
+
+.icomoonStyle{
+    font-size: 82px;    
+    margin-top:32px;
+}
+.iconFaStyle {
+    font-size: 82px;
+    margin-top: 32px; 
+}
+
+.tile:hover .path2{
+    color:#999;
+}
+.tile .path2{
+    color:#333;
+}
+
+#subListTile1 {
+    display: none;
+}
+
+.hide{
+    visibility: hidden;
+}
+#listUrl{
+    
+}
+
+#listUrlContainer{
+    text-align: left;
+    text-decoration: none;
+    font-size: 24px;
+    color:#FFF;
+    font-family:Arial, Helvetica, sans-serif;
+    max-width: 750px;
+    
+}
+.linkBox {
+    border: 1px solid #FFF;
+    border-radius: 3px;
+    display: flex;
+}
+
+.linkBox, a {
+    background-color: #0089D1;
+    text-decoration: none;
+    color:#FFF;
+}
+.linkBox:hover, a:hover {    
+    text-decoration: underline;
+}
+
+ul {
+    list-style-type: none;
+}
+li {
+    margin: 10px 0;
+}
+
+.linkIcone{
+    margin:0 5px;
+    font-size: 20px;
+    padding-top: 4px;
+}

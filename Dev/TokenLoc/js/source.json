@@ -1,0 +1,69 @@
+{
+  "items": [
+    {
+      "ordre": "1",
+      "id_unique": "R-ARA",
+      "lib_zone": "Région Auvergne-Rhône-Alpes"
+    },
+    {
+      "ordre": "1",
+      "id_unique": "R-BFC",
+      "lib_zone": "Région Bourgogne-Franche-Comté"
+    },
+    {
+      "ordre": "1",
+      "id_unique": "R-BRE",
+      "lib_zone": "Région Bretagne"
+    },
+    {
+      "ordre": "1",
+      "id_unique": "R-CVL",
+      "lib_zone": "Région Centre-Val de Loire"
+    },
+    {
+      "ordre": "1",
+      "id_unique": "R-COR",
+      "lib_zone": "Région Corse"
+    },
+    {
+      "ordre": "1",
+      "id_unique": "R-GES",
+      "lib_zone": "Région Grand Est"
+    },
+    {
+      "ordre": "1",
+      "id_unique": "R-HDF",
+      "lib_zone": "Région Hauts-de-France"
+    },
+    {
+      "ordre": "1",
+      "id_unique": "R-IDF",
+      "lib_zone": "Région Île-de-France"
+    },
+    {
+      "ordre": "1",
+      "id_unique": "R-NOR",
+      "lib_zone": "Région Normandie"
+    },
+    {
+      "ordre": "1",
+      "id_unique": "R-NAQ",
+      "lib_zone": "Région Nouvelle-Aquitaine"
+    },
+    {
+      "ordre": "1",
+      "id_unique": "R-OCC",
+      "lib_zone": "Région Occitanie"
+    },
+    {
+      "ordre": "1",
+      "id_unique": "R-PDL",
+      "lib_zone": "Région Pays de la Loire"
+    },
+    {
+      "ordre": "1",
+      "id_unique": "R-PAC",
+      "lib_zone": "Région Provence-Alpes-Côte d'Azur"
+    }
+  ]
+}

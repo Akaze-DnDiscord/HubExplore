@@ -1,0 +1,29 @@
+.fak.fa-coheris::before, .fa-kit.fa-coheris::before { content: "\e005"; }
+.fak.fa-dynamics::before, .fa-kit.fa-dynamics::before { content: "\e003"; }
+.fak.fa-efficy::before, .fa-kit.fa-efficy::before { content: "\e006"; }
+.fak.fa-eudonet::before, .fa-kit.fa-eudonet::before { content: "\e004"; }
+.fak.fa-explorelogo::before, .fa-kit.fa-explorelogo::before { content: "\e000"; }
+.fak.fa-hubspot::before, .fa-kit.fa-hubspot::before { content: "\e007"; }
+.fak.fa-oracle::before, .fa-kit.fa-oracle::before { content: "\e008"; }
+.fak.fa-remarques::before, .fa-kit.fa-remarques::before { content: "\e002"; }
+.fak.fa-sage::before, .fa-kit.fa-sage::before { content: "\e009"; }
+.fak.fa-salesforce::before, .fa-kit.fa-salesforce::before { content: "\e00a"; }
+.fak.fa-sugar::before, .fa-kit.fa-sugar::before { content: "\e00b"; }
+
+.fak, .fa-kit {
+  -moz-osx-font-smoothing: grayscale;
+  -webkit-font-smoothing: antialiased;
+  display: var(--fa-display, inline-block);
+  font-style: normal;
+  font-variant: normal;
+  text-rendering: auto;
+  line-height: 1;
+  font-family: "Font Awesome Kit";
+}
+
+@font-face {
+  font-family: "Font Awesome Kit";
+  font-style: normal;
+  font-display: block;
+  src: url("../webfonts/custom-icons.woff2") format("woff2"), url("../webfonts/custom-icons.ttf") format("truetype");
+}

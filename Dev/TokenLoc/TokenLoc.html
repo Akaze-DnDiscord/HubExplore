@@ -1,0 +1,33 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN">
+<html>
+    <head>
+        <meta charset="utf-8">
+        <title>Hub Explore</title>
+        <link rel="icon" href="../../img/favicon/favicon.ico">
+        <link rel="stylesheet" href="fontawesome/css/all.css">        
+        <link rel="stylesheet" href="css/TokenLoc.css" />
+
+        <script type="text/javascript" src="js/TokenLoc.js"></script>
+        <script type="text/javascript" src="js/jquery-3.6.0.js"></script>
+        
+        
+        <script type="text/javascript">
+            $( document ).ready( pageReadyTokenLoc );
+        </script>
+
+    </head>
+    <body>
+        <div id="componentTokenLoc" class="componentTokenLoc">
+            <input type="hidden" id="sourceEPCI" />
+            <input type="hidden" id="selectedEPCI" />
+            <div id="dropDownfield" class="dropDownfield">
+                <label for="searchEPCI" class="labelEpci" id="labelEpci">Région / Département / Intercommunalité / Ville</label>
+                <input type="text" id="searchEPCI" class="searchEPCI" name="searchEPCI" />
+            </div>
+            <div id="dropDownListe" class="dropDownListe dropDownListeHide">
+                <ul id="listeEpci" class="listeEpci">
+                </ul>
+            </div>
+        </div>
+    </body>
+</html>

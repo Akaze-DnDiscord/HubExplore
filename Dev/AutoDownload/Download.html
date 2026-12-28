@@ -1,0 +1,25 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN">
+<html>
+    <head>
+      <title>Explore - Test iframe</title>      
+      <script type="text/javascript" src="js/download.js"></script>
+      <script type="text/javascript" src="js/jquery-3.6.0.js"></script>
+      <script type="text/javascript">
+        $( document ).ready( pageReady );
+      </script>
+    </head>
+    <body>
+		<form name="form1">
+        <ul id="ListeDownload">
+            <li class="auto-download"><a href="https://dce-group.s3.eu-west-3.amazonaws.com/dce/CCAP.pdf?X-Amz-Expires=43200&response-cache-control=No-cache&response-content-disposition=attachment%3B%20filename%3DCCAP.pdf&response-content-encoding=octet-stream&response-content-type=application%2Foctet-stream&response-expires=Thu%2C%2001%20Dec%201994%2016%3A00%3A00%20GMT&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIATYM2TI2ZA75ANHED/20221129/eu-west-3/s3/aws4_request&X-Amz-Date=20221129T141150Z&X-Amz-SignedHeaders=host&X-Amz-Signature=82a2df49fbfc602fdfbdb8066c1c3aab69667363496105150608f535f68417c6">Fichier 1</a></li>
+            <li class="auto-download"><a href="https://dce-group.s3.eu-west-3.amazonaws.com/dce/CCAP.pdf?X-Amz-Expires=43200&response-cache-control=No-cache&response-content-disposition=attachment%3B%20filename%3DRC.pdf&response-content-encoding=octet-stream&response-content-type=application%2Foctet-stream&response-expires=Thu%2C%2001%20Dec%201994%2016%3A00%3A00%20GMT&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIATYM2TI2ZA75ANHED/20221129/eu-west-3/s3/aws4_request&X-Amz-Date=20221129T141358Z&X-Amz-SignedHeaders=host&X-Amz-Signature=c3c65d78f6d09ebfd2aa56d514702779673a59cdb04ff2cef23687472f25ddaf">Fichier 2</a></li>
+            <li>
+              <table><tr><td class="dlIcon"><i class="fa-solid fa-download"></i></td><td class="dlText">Fichier 1</td><td class="dlButton"><button type="button" onclick="">Télécharger</button></td></tr></table>
+            </li>
+        </ul>
+        <button type="button" id="downloadAll">Télécharger tout</button>
+
+        <iframe id="dlIframe" style="display:none;"></iframe>
+    </form>        
+    </body>
+</html>

@@ -1,0 +1,85 @@
+{
+    "items":[
+        {
+            "key": "Espace client - Accueil",
+            "value": "https://extranet.explore.fr/DotNet/Index.aspx",
+            "icon":"icomoon icon-Explorev2",
+            "clipboard":""
+        },
+        {
+            "key": "Espace client - Access By Dev",
+            "value": "https://extranet.explore.fr/DotNet/accessbydev.Aspx",
+            "icon":"icomoon icon-Explorev2",
+            "clipboard":""
+        },
+        {
+            "key": "Espace client Test - Accueil",
+            "value": "https://extranet.explore.fr/DotNetTest/Index.aspx",
+            "icon":"icomoon icon-Explorev2",
+            "clipboard":""
+        },
+        {
+            "key": "Espace client Test - Access By Dev",
+            "value": "https://extranet.explore.fr/DotNetTest/accessbydev.Aspx",
+            "icon":"icomoon icon-Explorev2",
+            "clipboard":""
+        },
+        {
+            "key": "Espace client - API",
+            "value": "https://extranet.explore.fr/ExploreAPI/Help",
+            "icon":"icomoon icon-Explorev2",
+            "clipboard":""            
+        },
+        {
+            "key": "Espace client - API - Business Immo",
+            "value": "https://extranet.explore.fr/ExploreAPI/Help?CleClient=715557D6-DCA1-4415-B17B-32EE8A87E07A",
+            "icon":"icomoon icon-Explorev2",
+            "clipboard":""            
+        },
+        {            
+            "key": "Espace client - Local",
+            "value": "https://Alex/PublicationLocal/accessbydev.aspx",
+            "icon":"icomoon icon-Explorev2",
+            "clipboard":""
+        },
+        {            
+            "key": "Espace client - Sandbox",
+            "value": "https://extranet.explore.fr/Sandbox/Index.aspx",
+            "icon":"icomoon icon-Explorev2",
+            "clipboard":""
+        },
+        {            
+            "key": "Espace client - DataForSuccess",
+            "value": "https://extranet.explore.fr/DataForSuccess/Index.aspx",
+            "icon":"icomoon icon-Explorev2",
+            "clipboard":""
+        },
+        {            
+            "key": "Espace client - DataForSuccess - AccessByDev",
+            "value": "https://extranet.explore.fr/DataForSuccess/accessbydev.aspx",
+            "icon":"icomoon icon-Explorev2",
+            "clipboard":""
+        },
+        {            
+            "key": "Espace client - Axa (Code agent dans le presse papier)",
+            "value": "https://extranet.explore.fr/dotnet/client/axa/AuthentificationAxa.aspx",
+            "icon":"icomoon icon-Explorev2",
+            "clipboard":"H004037"
+        },
+        {            
+            "key": "Gitlab - Documentation",
+            "value": "https://gitlab.infra.group/explore-group/documentation",
+            "icon":"icomoon icon-Explorev2",
+            "clipboard":""
+        },
+        {            
+            "key": "Batiplus",
+            "value": "https://construction.explore.fr/",
+            "icon":"icomoon icon-Explorev2",
+            "clipboard":""
+        }
+
+        
+        
+    ]    
+}

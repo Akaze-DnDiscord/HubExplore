@@ -1,0 +1,118 @@
+body {
+    font-family: 'Segoe UI', Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    color: #283941;
+}
+
+/*#region PHASES*/
+.phase-visual{
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.text-done{
+  color: #283941;
+  font-weight: 700;
+}
+.text-todo{
+  color: #EBEBEB;
+  font-weight: 700;
+}
+
+.phase-text{
+  width: 25%;
+  text-align: center;
+}
+
+.phase-visual-line {
+  display: contents;
+  vertical-align: middle;
+}
+.cell-content{
+  display: flex;
+}
+.phase-done{
+  z-index: 10;
+}
+.phase-in-progress{
+  z-index: 10;
+}
+.phase-todo{
+  z-index: 10;
+}
+.picto-bg{
+  color: #283941;
+  font-size: 26px;
+}
+.picto-fg{
+  color: #FFFFFF;
+  padding-left: 0px;
+  font-size: 13px;
+}
+.picto-in-progress{
+  color: #283941;
+  font-size: 38px;
+}
+.picto-todo{
+  color: #EBEBEB;
+  font-size: 28px;
+}
+.line-empty{  
+  width: 50%;
+  height: 0;
+  border: 2px solid #FFFFFF;
+  margin-top: 11px;
+  margin-bottom: 11px;
+  margin-left: -5px;
+  margin-right: -5px;
+  display:inline-block;
+  z-index: 5;
+}
+
+.line-done{  
+  width: 50%;
+  height: 0;
+  border: 2px solid #283941;
+  margin-top: 11px;
+  margin-bottom: 11px;
+  margin-left: -5px;
+  margin-right: -5px;
+  display:inline-block;
+  z-index: 5;
+}
+.line-done-in-progress{  
+  width: 50%;
+  height: 0;
+  border: 2px solid #283941;
+  margin-top: 16px;
+  margin-bottom: 16px;
+  margin-left: -1px;
+  margin-right: -1px;
+  display:inline-block;
+  z-index: 5;
+}
+
+.line-todo{
+  width: 50%;
+  height: 0;
+  border: 2px solid #EBEBEB;
+  margin-top: 11px;
+  margin-bottom: 11px;
+  margin-left: -3px;
+  margin-right: -3px;
+  display:inline-block;
+  z-index: 5;
+}
+
+.line-todo-in-progress{
+  width: 50%;
+  height: 0;
+  border: 2px solid #EBEBEB;
+  margin-top: 16px;
+  margin-bottom: 16px;
+  margin-left: -1px;
+  margin-right: -1px;
+  display:inline-block;
+  z-index: 5;
+}
+/*#endregion*/

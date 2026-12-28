@@ -1,0 +1,67 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN">
+<html>
+    <head>
+        <title>Hub Explore</title>
+        <link rel="icon" href="../../img/favicon/favicon.ico">
+        <link rel="stylesheet" href="fontawesome/css/all.css">
+        <link rel="stylesheet" href="css/MOAPhases.css" />
+    </head>
+    <body>              
+        <div id="main" class="main">
+            <table width="100%" class="phase-visual">
+                <tr id="text-top">
+                    <td class="phase-text text-done"></td>
+                    <td class="phase-text text-done"></td>
+                    <td class="phase-text text-done">Ex&eacute;cution</td>
+                    <td class="phase-text text-done"></td>
+                </tr>
+                <tr id="visual" class="phase-visual-line">
+                    <td id="picto-intention" class="cell-visual">
+                        <div class="cell-content">
+                            <div class="line-empty"></div>
+                            <span class='fa-stack phase-done'>
+                                <i class='fas fa-circle fa-stack-2x picto-bg'></i>
+                                <i class='fas fa-chevron-right fa-stack-1x picto-fg'></i>
+                            </span>
+                            <div class="line-done"></div>
+                        </div>
+                    </td>
+                    <td id="picto-conception" class="cell-visual">
+                        <div class="cell-content">
+                            <div class="line-done"></div>
+                            <span class='fa-stack phase-done'>
+                                <i class='fas fa-circle fa-stack-2x picto-bg'></i>
+                                <i class='fas fa-chevron-right fa-stack-1x picto-fg'></i>
+                            </span>
+                            <div class="line-done"></div>
+                        </div>
+                    </td>
+                    <td id="picto-execution" class="cell-visual">
+                        <div class="cell-content">
+                            <div class="line-done-in-progress"></div>
+                            <span class='phase-in-progress'>
+                                <i class='fas fa-circle picto-in-progress'></i>
+                            </span>
+                            <div class="line-todo-in-progress"></div>
+                        </div>
+                    </td>                                
+                    <td id="picto-livraison" class="cell-visual">
+                        <div class="cell-content">
+                            <div class="line-todo"></div>
+                            <span class="phase-todo">
+                                <i class='far fa-circle picto-todo'></i>
+                            </span>
+                            <div class="line-empty"></div>
+                        </div>
+                    </td>
+                </tr>
+                <tr id="text-bottom">
+                    <td class="phase-text text-done">Intention</td>
+                    <td class="phase-text text-done">Conception</td>
+                    <td class="phase-text text-done"></td>
+                    <td class="phase-text text-todo">Livraison</td>
+                </tr>
+            </table>
+        </div>
+    </body>
+</html>
